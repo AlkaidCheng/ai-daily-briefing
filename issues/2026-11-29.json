@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "heading": "Sunday, November 29, 2026",
+  "topLine": "On a quiet holiday weekend, the biggest story was China Telecom's Xing4.1-Preview: an open-weight, 285B-parameter MoE model that it says was trained entirely on 8,192 Huawei Ascend 910C chips, with no Nvidia hardware.",
+  "coverage": { "start": "2026-11-28T15:07:07Z", "end": "2026-11-29T15:07:16Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Google confirms Antigravity CLI custom agents now burn 4× the Gemini quota per token, a change it never documented",
+          "summary": "A user measured that `agy acp --agent <custom-agent>` uses exactly four times the weekly and 5-hour quota in version 1.5.17 compared with 1.5.16. A project collaborator replied that this is intentional: custom agents and their subagents are now billed at a higher rate, and built-in agents are unchanged. The 1.5.17 release notes don't mention the change, and the issue drew a 290-point HN thread about the lack of notice.",
+          "sources": [ { "name": "GitHub issue", "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50686688" } ] },
+        { "headline": "Unconfirmed cause: a user's entire Google account is disabled after Gemini use, and Google says it is investigating",
+          "summary": "A popular X user reported that their whole Google account, including sign-in-with-Google, was disabled. They suspect their Gemini usage. HN commenters say a Google representative acknowledged the case and a Google employee said a fix was underway, but Google has given no cause. The thread adds to months of developer complaints about unexplained Gemini ToS lockouts.",
+          "sources": [ { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50687973" }, { "name": "X: @complex_maths", "url": "https://twitter.com/complex_maths/status/2126864616538165581" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "China Telecom open-sources Xing4.1-Preview, a 285B MoE trained entirely on Huawei Ascend chips",
+          "summary": "Xing4.1-Preview is a 285B-parameter MoE with 17B active parameters and a native 1M-token context, released under Apache 2.0. The company says it was pretrained on 8,192 Ascend 910C chips with Huawei's MindSpore framework, with no Nvidia hardware or CUDA. The base weights went up earlier in the week and FP8 and NVFP4 versions were added today. SCMP covered it as a test of whether China can train frontier-scale models under US export curbs. Its benchmark scores are self-reported, including 80.8 on Terminal-Bench 2.1 and 89.3 on GPQA Diamond.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Hugging Face", "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview" }, { "name": "SCMP", "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Claude-BugHunter, a Claude Code skill bundle for bug-bounty work, tops GitHub trending",
+          "summary": "Security researcher Sachin Sharma's bundle has 85 skills and 16 slash commands, built from patterns in 681 disclosed reports, plus a Burp MCP integration. It is limited to authorized external testing and leaves out post-exploitation, C2 and evasion. It gained 1,219 stars today, reaching about 28k.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/elementalsouls/Claude-BugHunter" } ] },
+        { "headline": "Google Research's PaperOrchestra, a multi-agent framework for writing AI papers, climbs GitHub trending",
+          "summary": "PaperOrchestra turns raw ideas and experiment logs into submission-ready LaTeX papers. Separate agent steps handle the outline, literature review, section writing, refinement and plots. It comes from Google Cloud AI Research (arXiv:2604.05018) and is not an official Google product. It gained 162 stars today, reaching about 6.8k.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/google-research/paper-orchestra" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "'FP64 Is All You Want, INT8 Is All You Need': low-precision tensor cores emulate FP64 matrix multiplies up to 83× faster",
+          "summary": "Torsten Hoefler's group treats the Ozaki-II family of schemes as one combinatorial problem: find the fewest low-precision matrix multiplies that reproduce an FP64 result exactly. This yields the first FP6 schemes, a cheaper FP8 scheme than any before it, and an FP4 scheme the authors prove optimal within a stated range. On Blackwell GPUs, the emulation beats native FP64 by up to 83× on B300. The September preprint drew a 150-point HN discussion this weekend about AI chips cutting back FP64 hardware.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2609.37693" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50685643" } ] },
+        { "headline": "Knuth pauses error reports for his books, saying LLMs have made readers too productive",
+          "summary": "Donald Knuth posted a moratorium on new error reports for his books. He says reports produced with LLM help, many of them duplicates, now arrive faster than he can check them, so he won't review anything sent after November 25 until he updates his errata lists. It is a small, concrete case of AI-generated volume swamping scholarly review, and drew 475 points on HN.",
+          "sources": [ { "name": "Stanford (Knuth)", "url": "https://cs.stanford.edu/~knuth/moratorium.html" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50680168" } ] }
+      ] }
+  ]
+}
