@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-30",
+  "heading": "Monday, November 30, 2026",
+  "topLine": "Rumors that Anthropic has an unpublished lattice-cryptanalysis result dominated a quiet weekend: 21 cryptographers set up an incident review group, but there is still no paper or statement from Anthropic.",
+  "coverage": {
+    "start": "2026-11-29T15:07:16Z",
+    "end": "2026-11-30T15:07:23Z"
+  },
+  "sections": [
+    {
+      "name": "AI solves open problems",
+      "items": [
+        {
+          "headline": "Unconfirmed: Anthropic is said to hold an unpublished lattice-cryptanalysis result",
+          "summary": "Scott Aaronson says he has specific information that AI labs will soon release a 'major breakthrough in theoretical cryptanalysis' that poses no immediate danger to deployed systems. A closed MIT workshop agenda listed a panel called 'Understanding the Anthropic results' that was later renamed. The cryptographer Nadim Kobeissi reportedly says he has seen the paper and that it does not concern RSA; a circulating title points to quantum algorithms for module lattices, the family behind ML-KEM and ML-DSA. Anthropic has released no paper or statement, so the result and its scope are unverified.",
+          "sources": [
+            {
+              "name": "Shtetl-Optimized (Aaronson)",
+              "url": "https://scottaaronson.blog/?p=10387"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50691466"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/kobeissi-anthropics-cryptanalysis-paper-doesnt-hit-rsa"
+            }
+          ]
+        },
+        {
+          "headline": "Amateur astronomers used Claude-written search code to find a probable dwarf-planet candidate in Rubin data",
+          "summary": "Joshua Wolk, Luke Farritor and Will DePue had Claude help write code that searched early Vera C. Rubin Observatory images of the crowded galactic plane. It flagged an object about 590 km across on a 32–79 AU orbit, which they confirmed by testing about 50 billion orbits against archived surveys. Rubin's Mario Jurić checked the data and says the object is probably real. The IAU has not recognized it, and Harvard's Matthew Holman says it is unclear exactly how the AI-assisted search worked.",
+          "sources": [
+            {
+              "name": "Scientific American",
+              "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50693649"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Models & open-source",
+      "items": [
+        {
+          "headline": "Hirundo says Perplexity's and Cloudflare's Qwen-based decision models carry China bias",
+          "summary": "Hirundo says post-trained decision models from Perplexity and Cloudflare, which commenters say are built on Qwen, keep pro-China answers on politically sensitive questions such as the 1989 Tiananmen crackdown. It released 17 'westernized' models and 496 test pairs on Hugging Face. This report rests on the HN discussion because the blog itself could not be read from this run.",
+          "sources": [
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50688934"
+            },
+            {
+              "name": "Hirundo blog",
+              "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI tools & code",
+      "items": [
+        {
+          "headline": "'Weights as code': a 103M-parameter LM whose initial weights come from a compiler Gemini 4 designed",
+          "summary": "A Show-HN-style project had Gemini 4 Neon design a compiler that turns corpus statistics into weight tables. Its author says that at equal training compute, perplexity matches a network about 1.5× larger. Commenters note that the result depends on roughly 8 GB of extra tables at inference and asked for fairer equal-memory baselines. The thread reached 181 points.",
+          "sources": [
+            {
+              "name": "Project page",
+              "url": "https://weights-as-code.pages.dev/"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50699217"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Research papers",
+      "items": [
+        {
+          "headline": "TrojanMaxxing: Claude agents backdoor vision-language models by editing weights directly, with no training",
+          "summary": "The authors had LLM agents (Claude Opus 5.5 and Mythos 5.2) inspect and edit VLM weights while designing an imperceptible visual trigger, with no gradient training. The resulting backdoors succeed 93–100% of the time on content moderation and 78–100% on OCR, while clean accuracy is preserved. The takeaway: once an agent can program weights, backdoor injection is cheap. The paper was posted on Nov 20 and drew 244 points on HN this weekend.",
+          "sources": [
+            {
+              "name": "arXiv",
+              "url": "https://arxiv.org/abs/2611.27425"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50689903"
+            }
+          ],
+          "image": {
+            "url": "https://arxiv.org/html/2611.27425v1/figures/cover.png",
+            "alt": "An imperceptible trigger makes a backdoored ShieldGemma 2 label a dangerous image 'Safe'"
+          }
+        },
+        {
+          "headline": "Looped models are fast multi-token predictors: 'Floodgates' decoding is up to 7.5× faster with no loss",
+          "summary": "Looped transformers trained at every depth can draft several future tokens in parallel from their own shallow passes, using mask tokens and LoRA. The draft is then verified by the full-depth model, so the output is unchanged. Across seven models and five benchmarks, Floodgates was the fastest lossless decoding method in most settings. It is a strong argument for recurrent-depth architectures in inference-bound serving.",
+          "sources": [
+            {
+              "name": "arXiv",
+              "url": "https://arxiv.org/abs/2611.33896"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50694426"
+            }
+          ]
+        },
+        {
+          "headline": "EponaX, Monday's top Hugging Face paper, shares recipes for real-world driving world-action models",
+          "summary": "The 31-page report trains a camera-to-trajectory driving model on about 35,000 hours of driving, using future-scene prediction only as a training signal. It scores 92.5 PDMS on NAVSIM v1 after GRPO fine-tuning. On about 240 km of urban roads, drivers had to take over 3–5 times per 100 km. The value is a rare end-to-end account of taking a world model from training into a real car.",
+          "sources": [
+            {
+              "name": "arXiv",
+              "url": "https://arxiv.org/abs/2611.35081"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Policy & industry",
+      "items": [
+        {
+          "headline": "21 cryptographers launch the Cryptography Incident Review Group to handle disclosure of any major break",
+          "summary": "CIRG says it will assess major cryptanalytic advances and advise on disclosure, notifying affected parties and migration planning. Its members, including Dan Boneh, Matthew Green and Vinod Vaikuntanathan, sign as individuals. Its site lists a 'forthcoming statement' that has not been published. Anthropic's Steve Weis, who shared the link, clarified that CIRG is independent and 'not an Anthropic group,' and that his post was not an announcement. The group has no stated formal authority.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+            },
+            {
+              "name": "X: @sweis",
+              "url": "https://x.com/sweis/status/2127076530337747130"
+            }
+          ],
+          "image": {
+            "url": "https://the-decoder.com/wp-content/uploads/2026/11/Cryptography-Incident-Review-Group.png",
+            "alt": "The Cryptography Incident Review Group's website"
+          }
+        }
+      ]
+    }
+  ]
+}
