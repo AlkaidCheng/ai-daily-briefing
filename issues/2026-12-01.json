@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-01",
+  "heading": "Tuesday, December 1, 2026",
+  "topLine": "Anthropic published the lattice-cryptography papers rumored all weekend: an internal Claude model found a 'galactic' quasi-polynomial quantum algorithm for the module-lattice problems behind ML-KEM and ML-DSA. The main theorems are formalized in Lean, and Anthropic and outside cryptographers agree it poses no practical threat at deployed key sizes.",
+  "coverage": { "start": "2026-11-30T15:07:23Z", "end": "2026-12-01T15:07:32Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Anthropic delays its next model's pre-training to January to improve weight security and alignment",
+          "summary": "Dario Amodei wrote that pre-training of Anthropic's next frontier model is pushed back at least six weeks, from November to January, and that more than 100 technical staff have moved to alignment, security and safeguards work. As an experiment, Anthropic will also wait two weeks after training a new frontier model before using it for research on future models.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier" } ] },
+        { "headline": "Claude Mythos 5.2 comes to AWS GovCloud for verified US public-sector cyber defenders",
+          "summary": "Anthropic is offering Mythos 5.2, Opus 5.5 and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). It is the first time Mythos is available in GovCloud and the first region where it can handle ITAR-subject workloads. Access goes only to teams that pass the Cyber Verification Program, and Mythos has additional eligibility requirements on top of that.",
+          "sources": [ { "name": "Claude", "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50701430" } ] },
+        { "headline": "Google separates search history from AI training after criticism",
+          "summary": "Under a new setting, users can keep Search Services History on (Search, Maps, Shopping and more) while opting out of having their future activity used to train generative AI models. Until now, the only way to opt out of training was to turn the history off entirely. The setting rolls out globally over the coming months.",
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/" }, { "name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/" } ] }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "Anthropic publishes Claude-discovered lattice papers, including a 'galactic' quantum attack on module lattices",
+          "summary": "Anthropic released four papers whose results, it says, were discovered by an unreleased internal Claude model. The headline result is a quasi-polynomial-time quantum algorithm for low-rank module-lattice problems (the structure underlying ML-KEM and ML-DSA); the others give new reductions that strengthen the foundations of unstructured LWE/SIS. The main theorems are machine-checked in AI-written Lean 4, though whether the Lean statements match the papers is left to readers. Anthropic, Cloudflare and Scott Aaronson agree the algorithm is impractical: it would need billions of logical qubits and is far slower than classical attacks at deployed sizes. They still recommend hybrid schemes and crypto-agility. The papers have not been peer-reviewed.",
+          "sources": [ { "name": "GitHub: anthropics/formal-math", "url": "https://github.com/anthropics/formal-math/tree/main/lattices" }, { "name": "Cloudflare blog", "url": "https://blog.cloudflare.com/pq-is-still-safe/" }, { "name": "Shtetl-Optimized", "url": "https://scottaaronson.blog/?p=10405" } ] },
+        { "headline": "Gemini 4 Argon and Molecule.one's robotic lab find a new one-pot carbon–carbon coupling reaction",
+          "summary": "Over about a month, Google DeepMind's Gemini 4 Argon, paired with Molecule.one's automated Maria lab, proposed, planned and analyzed a skeletal-editing reaction that joins two common building blocks and works across a broad range of substrates. Human chemists caught AI errors along the way, including hallucinated readings of cited papers. The result is a ChemRxiv preprint and has not been peer-reviewed.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/" }, { "name": "ChemRxiv preprint", "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Baidu open-sources Unlimited-SVG, a small model that redraws images as editable SVG",
+          "summary": "The MIT-licensed 3B MoE model is built on DeepSeek-OCR and activates about 0.5B parameters per token. It converts raster images into structured, editable SVG, and Baidu says it can sustain outputs of more than 10,000 tokens. The release notes are dated December 1, and Baidu has published no benchmarks.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Hugging Face", "url": "https://huggingface.co/baidu/Unlimited-SVG" } ],
+          "image": { "url": "https://huggingface.co/baidu/Unlimited-SVG/resolve/main/assets/unlimited-svg-case-studies.gif", "alt": "Case studies of images converted to SVG by Unlimited-SVG" } },
+        { "headline": "Mistral releases Clipstral, an Apache-2.0 image, video and text embedding model",
+          "summary": "Mistral Multimodal Embed (Clipstral) is a 1.24B-parameter dual encoder that maps images, video and multilingual text into one 1,024-dimensional space. Across 37 zero-shot benchmarks it scores 80.2 R@1 on image retrieval and 64.0 on video retrieval. Mistral says that makes it the best image and video retriever up to 4B parameters; these are Mistral's own figures.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Hugging Face", "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" } ],
+          "image": { "url": "https://cdn-uploads.huggingface.co/production/uploads/69b0227fc166b6aed8902115/yO7LgHa-aUUQ0-tXS4LQh.png", "alt": "Clipstral benchmark comparison chart" } }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Hetzner launches a commercial, EU-hosted inference API",
+          "summary": "The German cloud host has turned its free inference experiment into a paid, OpenAI-compatible API. According to the HN discussion, it serves GLM 5.3 Flash, Aleph Alpha's Kolibri 1 and embedding models, with prompt caching and a hard cost cap. Commenters welcomed an EU-sovereign option but debated its pricing against OpenRouter. The thread drew 360 points; this item rests mainly on that discussion because Hetzner's page was unreachable.",
+          "sources": [ { "name": "Hetzner", "url": "https://www.hetzner.com/ai/inference-api/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50712416" } ] },
+        { "headline": "Belfort Labs demos Llama 3.1 8B running fully homomorphically encrypted at 1.7 tokens/s",
+          "summary": "In this research preview, the server runs inference on prompts it cannot read, using the lattice-based CKKS scheme. HN commenters, including FHE researcher Jeremy Kun, discussed its limits: for now every user shares one key, message length still leaks, and one commenter says it needs 8 B200 GPUs. The thread drew 228 points; details come from that discussion because the demo site was unreachable.",
+          "sources": [ { "name": "Belfort Labs", "url": "https://bel.belfortlabs.com/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50707490" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Post-hoc unlearning fails to remove capabilities from open-weight models",
+          "summary": "Testing models from 67M to 8B parameters, the authors find that 'unlearned' models still pick out the right answer in multiple-choice or yes/no formats. Gentle edits are undone by just 8 fine-tuning examples, and casting weights from fp32 to bf16 erases the edits altogether. Takeaway: unlearning can't yet be the main basis for safety assurances on open weights.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2611.38283" } ] },
+        { "headline": "LoopTitan: looped MoE gains come from shape and optimizer, not parameter reuse",
+          "summary": "In Tuesday's top Hugging Face paper, the authors compare looped mixture-of-experts models against matched baselines and find that reusing parameters adds almost nothing. Most of the gain comes from network shape, and the residual-scaling benefit vanishes under the Muon optimizer. They release a stronger standard baseline and 17 pretrained models.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2611.34821" }, { "name": "HF papers", "url": "https://huggingface.co/papers/date/2026-12-01" } ] },
+        { "headline": "Direct access attention: constant-cost associative recall via learned binary addresses",
+          "summary": "Instead of comparing a query with every earlier token, each value is stored in a slot addressed by a binary code learned from its key, so lookup cost doesn't grow with context length. In associative-recall tests it matches softmax attention at 512 key-value pairs, where linear attention reaches 0.34 accuracy and a state-space model falls to chance. The catch is memory: storage grows exponentially with key width.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2611.38402" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Amodei calls for laws to slow the frontier; hours later, OpenAI proposes 'evolving limits' on superintelligence",
+          "summary": "Amodei proposed that agencies be able to block models that cross capability thresholds without matching safety and security gains, plus a 60–90 day waiting period to curb recursive self-improvement; critics called even that too fast. Hours later, Altman and Brockman called for shared standards that tie each capability threshold to proven safeguards, using perplexity as the metric. Their post includes no government role. OpenAI also disclosed that it paused training and evaluation of its most capable models in September.",
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/" }, { "name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" } ] },
+        { "headline": "Nvidia adds compliance and security chiefs and mandates GPU tracking abroad as Huang faces Congress",
+          "summary": "Nvidia will require all non-US 'neocloud' customers to run its Fleet Intelligence software, which can produce attestation data on GPU locations, and is creating chief compliance and chief security officer roles. The moves follow reports that banned Blackwell chips turned up at a Megaspeed-linked site in China. In a statement to Congress on Tuesday, Huang denied any export violations and defended limited chip sales to China.",
+          "sources": [ { "name": "NVIDIA newsroom", "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" }, { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/" } ] }
+      ] }
+  ]
+}
