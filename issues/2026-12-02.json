@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "heading": "Wednesday, December 2, 2026",
+  "topLine": "Amazon released Ergo at re:Invent, its first open-weight model: a 1.1-trillion-parameter coding and agent model that Amazon says is the strongest US open-weight model on several software-engineering benchmarks.",
+  "coverage": { "start": "2026-12-01T15:07:32Z", "end": "2026-12-02T15:07:26Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "OpenAI and AWS expand their partnership: GPT-6 cyber models and managed OpenAI agents come to Bedrock",
+          "summary": "At re:Invent, OpenAI made GPT-6 Cyber available on Bedrock through Daybreak Red, and GPT-6 Sol and Luna through Daybreak Blue, for eligible customers. It also launched Amazon Bedrock Managed Agents for OpenAI in preview and will let OpenAI models run in customers' own data centers via AWS AI Factories. OpenAI says its models have grown faster on Bedrock than any other provider's, and it is funding up to $25M in AWS credits for essential-services customers.",
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/openai-aws-reinvent-2026/" } ] },
+        { "headline": "Nvidia previews Nemotron 4 at GTC Washington as Vera Rubin instances reach general availability on AWS",
+          "summary": "Nvidia announced the Nemotron 4 open model family for long-running coding and enterprise agents. Nemotron 4 Super comes first, in early 2027, followed by Ultra and Lightning; Nvidia gave no sizes. The Nemotron Coalition adds Cognition, the companies behind vLLM and SGLang, and security-data suppliers. Separately, EC2 P7 instances on Vera Rubin are now generally available, with 2.3–2.6× the GPU compute of the Blackwell generation.",
+          "sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models" }, { "name": "NVIDIA blog", "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/" } ] },
+        { "headline": "OpenAI brings dots, its proactive ChatGPT assistant, to Plus users worldwide",
+          "summary": "Dots, the always-on agents launched at DevDay in September, are expanding to ChatGPT Plus globally, including the EEA, UK and Switzerland, and to all Business seats. They are on by default for Enterprise, free through January 13. With the user's approval, dots can now log in to sites and check out with ChatGPT Wallet, and they are reachable by phone, CarPlay and iMessage.",
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Amazon releases Ergo, its first open-weight model, built for coding and agents",
+          "summary": "Ergo is a 1.1-trillion-parameter open-weight model (license terms not yet stated). It is served on Bedrock on Trainium3 at more than 400 tokens per second, or about 2,200 in a 'turbo mode', and can also be self-hosted with vLLM or SGLang. In Amazon's own tests it scores 74.2 on DeepSWE, second to Kimi K3.1 Pro's 77.9, and Amazon calls it the top US open-weight model on several agentic benchmarks. It trails Opus 5.5 and GPT-6 Astra on Amazon's internal software-engineering evaluation. The announcement drew more than 1,600 points on Hacker News.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Amazon", "url": "https://www.aboutamazon.com/amazon-ergo" }, { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50718402" } ] },
+        { "headline": "Google DeepMind open-sources CellGemma, which predicts how cells respond to drugs, with an early lab-tested lead",
+          "summary": "CellGemma is an Apache-2.0 model built on Gemma 4 E4B, trained on more than 564 million cell states and small enough to run on a single workstation GPU. DeepMind says it is the only model in its study to beat the population-average baseline on all 32 evaluations. In lab tests on thyroid-cancer cell lines, drugs it prioritized raised GPNMB levels enough for GPNMB-targeted CAR T cells to kill tumor cells they could not kill before. This is a preprint result in cell lines and has not been peer reviewed.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" }, { "name": "CellGemma report", "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" } ],
+          "image": { "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/V_BLB6cW_9QfgGRq/cellgemma_dark_cell_studio.gif", "alt": "CellGemma takes cell context and a perturbation as input and predicts gene-expression changes" } }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Heretic, the popular refusal-removal tool, passes to a community maintainer",
+          "summary": "The README of Heretic, Philipp Emanuel Weidmann's (p-e-w) training-free tool for removing refusals from LLMs by directional ablation, now says a 'new official Heretic community' maintains it. Weidmann's original repo gained about 520 stars on GitHub trending today. The reason for the handover is not stated in the repo; the HN discussion (196 points) points to the original author stepping back.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/Vinay-Umrethe/heretic" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50724245" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Freehand: an agent harness that 'decides the least' beats Claude Code, Codex and Gemini CLI",
+          "summary": "This was the top Hugging Face paper on Dec 2, with an author who interned at Microsoft Research Asia. Freehand gives a frontier model only a shell, its own memory and a usage meter, with no preset tools, timeouts or forced context compaction. It beat each lab's own harness in all 11 settings tested, by 5.1 points on average at about half the cost. The takeaway: rigid scaffolding now holds frontier models back, though it still helps weaker models.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.02442" }, { "name": "HF papers", "url": "https://huggingface.co/papers/2612.02442" } ],
+          "image": { "url": "https://arxiv.org/html/2612.02442v1/fig1_teaser.png", "alt": "Score versus per-task cost: Freehand scores highest at the lowest cost across settings" } },
+        { "headline": "Tracing how post-training erodes refusals: Tülu 3 8B goes from 91.5% to 68.1% refusal",
+          "summary": "This study follows refusal of harmful prompts through each post-training stage. Refusal falls after preference optimization (DPO) and again after reinforcement learning (RLVR), and harmful answers triple, from 5% to 15.6%. A single steering vector recovers most of the lost refusal but makes the model over-refuse benign prompts. Ten refusal examples recover 38% with almost no over-refusal. The cause of the decline is still unexplained.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.00274" } ] },
+        { "headline": "EnvOpt: optimizing the training environment, not just the agent, improves tool-use post-training",
+          "summary": "EnvOpt maps an agent's weak behaviors and iteratively builds training environments aimed at them. It reports substantial gains on τ²-Bench, BFCL-v4 and AppWorld, where simply training on standard environments showed no consistent improvement. It was the #3 Hugging Face paper on Dec 2 and comes from an author team that overlaps with Freehand's.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2611.41901" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Newsom says he will issue an executive order next week to prepare agencies for AI safety bills that have not yet passed",
+          "summary": "Speaking at a Politico event on Dec 1, the California governor said the order will get state agencies ready to implement new AI safety bills before they pass. Four lawmakers drafted the bills from his administration's November report, including Sen. Josh Becker's AI development 'pacing' bill and Sen. Jerry McNerney's mandatory safety evaluations. Newsom would like them passed in a special session so they take effect immediately. A new Legislature is sworn in on Dec 7.",
+          "sources": [ { "name": "CalMatters", "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/" } ] }
+      ] }
+  ]
+}
