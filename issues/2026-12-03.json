@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-03",
+  "heading": "Thursday, December 3, 2026",
+  "topLine": "Jeff Dean's Discovery Loop raised a $1.2 billion seed round to automate research, as Anthropic and Google DeepMind each posted new AI-generated proofs of long-open math problems that no outside expert has yet checked.",
+  "coverage": { "start": "2026-12-02T15:07:26Z", "end": "2026-12-03T15:07:38Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+          "summary": "Google's new real-time voice model has adjustable thinking levels and video that speaks up proactively. Google says it reaches first audio in 0.39 s, more than 3× faster than Gemini 3.8 Live, and scores 79.6% on Tau Voice v2, up from 65.1%. It is rolling out in Gemini Live, Search Live and Antigravity, and is in preview in AI Studio and the Live API. The Live Translate model covers 70+ languages in the Translate app and Google Meet, and all audio output carries a SynthID watermark.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50732125" } ],
+          "image": { "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__li.width-200.format-webp.webp", "alt": "Header image for Gemini 4 Live and Gemini 4 Live Translate" } }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "Anthropic posts a Claude-found counterexample to the invariant subspace problem on Hilbert space",
+          "summary": "Anthropic added a five-page paper credited to 'Claude (Anthropic)' to its formal-math repository. It describes a bounded operator on ℓ² whose only closed invariant subspaces are {0} and the whole space, which would settle a decades-old question in operator theory in the negative. An internal Claude model wrote both the proof and a Lean 4 formalization, and Anthropic researchers say they read and confirmed the argument. No outside mathematician has reviewed it yet, and the repository says no machine checks that the Lean statement matches the paper.",
+          "sources": [ { "name": "GitHub: anthropics/formal-math", "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces" },
+                       { "name": "MLQ.ai", "url": "https://mlq.ai/news/anthropic-posts-claudes-claimed-disproof-of-invariant-subspace-problem/" } ] },
+        { "headline": "Google DeepMind claims AI proofs of Cohen–Lenstra predictions for 5-torsion and 3-torsion in class groups",
+          "summary": "DeepMind's Superhuman Reasoning team posted two preprints, steered by mathematician Carlo Pagano. They claim that the average 5-torsion in class groups of imaginary quadratic fields equals 2, as the 1984 Cohen–Lenstra heuristics predict, and that the second moment of 3-torsion is bounded. The arguments came from DeepMind's 'Cogentic' agent harness running on an internal Gemini 4. The Lean formalizations are 'to be added shortly', and the papers are not on arXiv or peer-reviewed, so these remain claims.",
+          "sources": [ { "name": "GitHub: google-deepmind/superhuman", "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra" },
+                       { "name": "Crypto Briefing", "url": "https://cryptobriefing.com/google-deepmind-cohen-lenstra-conjecture-gemini-4/" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Lumine 2: an open 10B agent that plays full AAA games such as Cyberpunk 2077 from start to finish",
+          "summary": "Lumine Research released Apache-2.0 weights for a Qwen3.5-9B-based agent that reads screen pixels and outputs keyboard and mouse actions. The authors report that it finished the main storylines of Cyberpunk 2077 (23.7 h) and Spider-Man 2 (about 23 h), and the unseen Phantom Liberty expansion. It runs alongside the game on a single consumer GPU at 136 ms per step. Gameplay data, the training recipe and the inference engine are also being released. Results are self-reported.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "Hugging Face", "url": "https://huggingface.co/LumineResearch/Lumine2" },
+                       { "name": "arXiv", "url": "https://arxiv.org/abs/2612.02332" } ],
+          "image": { "url": "https://huggingface.co/LumineResearch/Lumine2/resolve/main/assets/teaser.jpg", "alt": "Lumine 2 teaser showing the agent playing AAA games" } },
+        { "headline": "Ai2's DR Tulu 2: a 4B open deep-research agent trained in simulated search environments",
+          "summary": "Ai2 and its collaborators train deep-research agents against a local, synthesized search corpus, which cuts search wait per rollout 233×. They report no sim-to-real gap compared with training on live web search. The authors say the resulting DR-Tulu2-4B leads open deep-research agents on 9 of 10 benchmarks and matches general models nearly 100× its size. Weights and data are open.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.02821" },
+                       { "name": "AI Weekly", "url": "https://aiweekly.co/alerts/ai2-opens-4b-dr-tulu-2-tops-9-of-10-open-dr-benchmarks" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Truss, Bret Taylor's programming language for agent-written software, draws HN attention",
+          "summary": "Truss is built around checking code rather than writing it by hand. Packages are organized as formally specified contracts, and implementations ship with proofs that the compiler checks and preserves through linking. The aim is to spend agent tokens at authoring time on long-term correctness. Taylor announced it as a personal project on Nov 30. It reached 125 points on Hacker News on Dec 2, and the repository shows about 700 stars.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/finiteloop/truss" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50733838" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "EmbodiVerse: frontier models succeed on under half of physical tasks across 143 robot bodies",
+          "summary": "This was the top Hugging Face paper of the day. A team of 55 authors from Tsinghua, PKU, NVIDIA, Stanford, Berkeley, MIT and others built 1,000 simulated tasks on 143 embodiments, from cranes and harvesters to surgical and space robots, and added faults such as missing URDF files and degraded sensors. The best model, GPT-6.2 Astra, succeeds on 47% of the 100-task core set and 35.7% under disruptions. The takeaway: models plan and recognize their own bodies reasonably well but still fail at precise contact and dynamic stabilization.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.04362" },
+                       { "name": "HF Papers", "url": "https://huggingface.co/papers/2612.04362" } ],
+          "image": { "url": "https://arxiv.org/html/2612.04362v1/gallery.png", "alt": "Gallery of EmbodiVerse task examples across diverse robot embodiments" } },
+        { "headline": "Scaling Past Memorization: more training data reduces memorization only slowly",
+          "summary": "The authors ran a controlled experiment and analyzed more than 160 checkpoints. They find that adding data for a fixed model size reduces memorization, but slowly, and some persists even at extreme data-to-parameter ratios. Recurring facts such as major events and headline financial results are the most likely to be memorized. The takeaway: tests on events before a model's cutoff, such as financial backtests, can be inflated by recall rather than reasoning.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.03106" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Jeff Dean's Discovery Loop raises a $1.2 billion seed round to automate research",
+          "summary": "The public benefit corporation was founded by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le. Radical Ventures and Khosla Ventures led the round, with Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and more than 200 angels, including Hinton and LeCun. It is among the largest seed rounds on record. The 43-person company plans to automate the experimental loop in ML first, then in science and engineering. It has disclosed no valuation or product.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" },
+                       { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-to-accelerate-scientific-research/" } ] },
+        { "headline": "US agencies and eight tech giants urge faster post-quantum migration after AI cryptanalysis advances",
+          "summary": "ONCD, NSA and CISA issued a joint statement saying frontier models have solved some previously unsolved math problems relevant to cryptography. They say this is not an immediate, widespread threat but urge organizations to speed up the move to post-quantum cryptography. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle co-signed a statement backing the guidance and urging migration to NIST's PQC standards 'as soon as possible'. The statement follows Anthropic's lattice-cryptanalysis papers earlier this week.",
+          "sources": [ { "name": "CISA", "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" },
+                       { "name": "Anthropic", "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" } ] },
+        { "headline": "Update: Jensen Huang concedes some Nvidia chips were diverted to China after 11 hours of questioning",
+          "summary": "According to Rep. Gregory Meeks and committee readouts, Huang acknowledged during a closed-door congressional interview that some Nvidia chips were diverted to China. That reverses his earlier dismissal of smuggling as 'fake news'. In his prepared remarks, he maintained that Nvidia followed export laws and that, to his knowledge, its customer Megaspeed did not divert chips. Neither Nvidia nor Huang has been charged with wrongdoing. Lawmakers say he is softening his opposition to anti-smuggling bills.",
+          "sources": [ { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html" },
+                       { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china" } ] }
+      ] }
+  ]
+}
