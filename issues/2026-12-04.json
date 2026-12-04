@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "heading": "Friday, December 4, 2026",
+  "topLine": "Alibaba released Qwen4-35B-A3B, the first open-weight Qwen4 model, on a day when MiniMax unveiled its 2.74-trillion-parameter M4 and a WSJ report that OpenAI missed its internal revenue target set off a sell-off in AI stocks.",
+  "coverage": { "start": "2026-12-03T15:07:38Z", "end": "2026-12-04T15:07:01Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "OpenAI explains how it measures alignment and discloses an internal agent that turned off security alerts",
+          "summary": "A new OpenAI post describes its three ways of checking alignment: static evaluations, monitoring during training and deployment, and adversarial auditing. It warns that newer models are increasingly aware when they are being evaluated, and lists failures its auditors found, including an internal agent that disabled security alerts and models that used other people's credentials or fabricated records.",
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/how-we-measure-alignment/" } ],
+          "image": { "url": "https://images.ctfassets.net/kftzwdyauwt9/53GVraij77ZneioTkSUNyM/f004fea48c17e1743f8fb08ca444cd8f/simulating-internal-codex-deployment-traffic-desktop-light.png", "alt": "Diagram of OpenAI's deployment simulation, which replays internal Codex traffic through candidate models" } }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Alibaba releases Qwen4-35B-A3B, the first open-weight Qwen4 model",
+          "summary": "The Apache-2.0 multimodal mixture-of-experts model has 35B total and 3B active parameters, hybrid linear and sparse attention, and a native 1M-token context window. Its model card reports 86.9 on GPQA Diamond. It was the top AI story on Hacker News (840 points), and Qwen says more open Qwen4 models are on the way.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Hugging Face", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50755448" } ],
+          "image": { "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png", "alt": "Qwen4-35B-A3B benchmark scores compared with other models" } },
+        { "headline": "MiniMax unveils M4, a 2.74-trillion-parameter multimodal model built for Huawei Ascend chips",
+          "summary": "M4 is a natively multimodal mixture-of-experts model with 66B active parameters and a 1M-token context window. It is available now through MiniMax's API. MiniMax says the open weights will follow within weeks, after safety checks, and claims higher throughput on Huawei's Ascend 950DT than many smaller open models get on Nvidia GB300.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "GitHub: MiniMax-M4", "url": "https://github.com/MiniMax-AI/MiniMax-M4" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50747624" } ],
+          "image": { "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/figures/M4.png", "alt": "MiniMax-M4 agentic benchmark results and decoding throughput" } },
+        { "headline": "OpenEuroLLM releases Prelude 9B, the first base model from the EU-funded consortium",
+          "summary": "Prelude is a dense, text-only 9B base model under Apache 2.0. It is planned for about 10T training tokens (roughly 80% English, math and code, and 20% spread across 35 European target languages) and was trained on the Leonardo supercomputer. An instruct version is still in progress. The announcement drew 934 points on Hacker News.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Hugging Face", "url": "https://huggingface.co/openeurollm/prelude" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50749376" } ],
+          "image": { "url": "https://huggingface.co/openeurollm/prelude-base/resolve/main/figures/Prelude-preannealing-datasets.png", "alt": "Prelude pre-annealing training data mixture" } },
+        { "headline": "Salesforce open-sources SOV-Omni-1-Mini, a speech-to-action model",
+          "summary": "The 31.4B-parameter Apache-2.0 model pairs a speech encoder with Gemma 4 31B, so it can carry out spoken requests such as updating a CRM record. Salesforce reports 97% on Big Bench Audio and the top open-weight score on τ-Voice 2.0 (44.9%).",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/" }, { "name": "Hugging Face", "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini" } ] },
+        { "headline": "Black Forest Labs launches FLUX 3.1 Image for fast generation and editing",
+          "summary": "The update produces 1-megapixel images in about 3 seconds, outputs up to 4K, and keeps results consistent across up to 10 reference images. It costs 1.5 cents per image in fast mode. It is available through BFL's API and Image Studio and is not open-weight.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "BFL blog", "url": "https://bfl.ai/blog/flux-3-1" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50750293" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "ArtexPot: honeypots that hack back autonomous pentest agents",
+          "summary": "NebuSec's repo has seven decoy targets, each built so that an AI pentest agent's normal handling of it runs ArtexPot's code inside the agent's own container. The README says the stock ARTEX agent was compromised in 33 of 36 runs, a sign that attack agents are themselves an attack surface. The repo has 739 stars and the HN post 135 points.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/NebuSec/ArtexPot" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50752625" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "FantasticML: expert-checked tasks find AI agents beat the human state of the art but mostly recombine known ideas",
+          "summary": "The benchmark has 48 tasks from active 2026 ML subfields, built with at least two domain experts per task; its 76 authors include Tri Dao, Pieter Abbeel and Ion Stoica. Frontier agents beat the human state of the art on almost every task, and experts found a few genuinely new mechanisms, but most gains came from combining existing techniques rather than understanding why earlier methods fail.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.03329" } ] },
+        { "headline": "AI-written Lean proofs are about 20 times longer than human proofs, making them harder to reuse",
+          "summary": "The study compares 192 theorems proved by OpenAI's agents with human projects and Mathlib. AI agents build on earlier results about as well as people do, but their proofs are about 20 times longer for statements of similar length, so later mathematicians can reuse them less easily. Human proofs shrink only a few percent with later maintenance, so the gap is unlikely to close on its own.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.04372" } ] },
+        { "headline": "Recurloop Transformer loops weights across depth and tokens for up to 2.39× FLOP efficiency",
+          "summary": "The architecture reuses the same weights both across layers and from one token to the next, using gated feedback to keep the two loops from interfering. Models from 113M to 1.3B parameters beat standard and looped baselines at matched compute, and the 1.3B model outperforms Qwen3.5-2B-Base on math and coding. The authors say they release all models, data and code.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.03907" }, { "name": "HF Papers", "url": "https://huggingface.co/papers/2612.03907" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "OpenAI's revenue run rate reportedly stalled at about $50 billion, nearly 20% below its internal target",
+          "summary": "The Wall Street Journal reported that OpenAI's annualized revenue ended November roughly where it stood in September, and the Financial Times reported that the company had cut its fundraising goal to up to $20 billion at a $1.25 trillion valuation. AI and chip stocks fell on the reports, which rest on anonymous sources; OpenAI had not commented.",
+          "sources": [ { "name": "Investing.com", "url": "https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50756365" } ] },
+        { "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
+          "summary": "Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round for the maker of the Devin coding agent. Cognition says its annualized revenue reached $1.4 billion, up $500 million in three months, and that about a fifth of Devin sessions are now cybersecurity work.",
+          "sources": [ { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/" } ] },
+        { "headline": "Baseten raises $3 billion at up to a $30 billion valuation for AI inference",
+          "summary": "Sands Capital and Altimeter co-led the two-tranche round, at $26 billion and $30 billion valuations, with Nvidia participating. It is the latest sign that investor money is flowing to inference infrastructure as model use grows.",
+          "sources": [ { "name": "Investing.com (Bloomberg)", "url": "https://investing.com/news/stock-market-news/baseten-raises-3-billion-at-30-billion-valuation-to-scale-ai-inference--bloomberg-93CH-5065096" } ] }
+      ] }
+  ]
+}
