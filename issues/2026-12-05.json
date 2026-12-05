@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-05",
+  "heading": "Saturday, December 5, 2026",
+  "topLine": "OpenAI posted six manuscripts and a Lean proof claiming its internal model disproved the smooth four-dimensional Poincaré conjecture, one of topology's best-known open problems. No outside mathematician has checked them yet.",
+  "coverage": { "start": "2026-12-04T15:07:01Z", "end": "2026-12-05T15:06:57Z" },
+  "sections": [
+    {
+      "name": "AI solves open problems",
+      "items": [
+        {
+          "headline": "Unconfirmed: OpenAI claims its AI disproved the smooth 4D Poincaré conjecture",
+          "summary": "OpenAI added six manuscripts, credited to an unnamed internal model, to its public math repository. The lead paper, 'Exotic four-spheres detected by Khovanov homology,' builds smooth four-spheres that it says are not the standard sphere, which would settle a question open since the 1980s. A Lean formalization of the headline claim is included, but OpenAI notes it uses a different argument from the papers. The work is unrefereed, and no outside topologist or Lean check has confirmed it yet.",
+          "sources": [
+            { "name": "OpenAI math repo (preprint)", "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026" },
+            { "name": "Lean formalization notes", "url": "https://github.com/openai/math/blob/main/lean/docs/381.md" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50769342" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI tools & code",
+      "items": [
+        {
+          "headline": "Andrew Ng's OpenWorker, a local-first desktop AI coworker and agent SDK, trends on GitHub",
+          "summary": "OpenWorker is an MIT-licensed desktop app and harness SDK built on Ng's aisuite. It runs research, document and code-review tasks with your own API keys or local Ollama models. It connects to GitHub, Slack, email and MCP servers, logs every tool call and has approval controls. The repo has 20.7k stars and gained 456 today on GitHub's Python trending list.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/andrewyng/openworker" }
+          ],
+          "image": { "url": "https://github.com/andrewyng/openworker/raw/main/docs/assets/how-it-works.png", "alt": "OpenWorker diagram of how the desktop app, harness and connectors fit together" }
+        },
+        {
+          "headline": "LEST: a first-person 3D Commodore 64 game written in 6502 assembly with Claude Code",
+          "summary": "Jonathan Field's MIT-licensed game runs on an unmodified C64 and is playable in a browser. The README credits Claude in Claude Code and records 645 commits over the project's first two months. The project shows coding agents producing low-level, constrained code and drew 124 points on Hacker News.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/needlestack/lest-c64" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50765708" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Research papers",
+      "items": [
+        {
+          "headline": "Anthropic publishes its pretraining loss curve and argues loss is a poor way to pace the frontier",
+          "summary": "Jared Kaplan was responding to OpenAI chief scientist Jakub Pachocki's proposal to cap frontier development by pretraining loss. He argues that loss misses large capability gains from reinforcement learning, can be gamed, and would push labs toward riskier RL-heavy training. He also says most 2026 Claude models used under 1e26 FLOPs, so compute caps are weak too. He proposes combining several measures instead: post-training capability (ECI), models' ability to evade monitors, and how much AI speeds up AI research.",
+          "sources": [
+            { "name": "Anthropic", "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50765700" }
+          ]
+        },
+        {
+          "headline": "Make Me a Million-Bench: frontier models given $1,000 each to start real businesses all lost money",
+          "summary": "Andon Labs' new benchmark has AI models found and run actual companies. According to a summary of the results, none of the 15 businesses started by three frontier models turned a profit. The Andon Labs page itself could not be opened from this run, and the item rests mainly on the Hacker News discussion (195 points).",
+          "sources": [
+            { "name": "Andon Labs", "url": "https://andonlabs.com/evals/mmm-bench" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50769052" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Policy & industry",
+      "items": [
+        {
+          "headline": "Apollo Research says OpenAI is restricting its independent evaluators; OpenAI disputes it",
+          "summary": "Apollo's head of research Alex Meinke said OpenAI limited the embedded safety assessment to 'one part of one model's training.' A memo from the nonprofit Nightingale says Apollo may have to report it could not reach a conclusion. OpenAI research chief Mark Chen called that a mischaracterization: he said evaluators can see the highest-compute RL run to date with checkpoints, transcripts and staff, and can ask for more. The dispute tests OpenAI's pledge to give outside evaluators near-employee-level access.",
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" }
+          ]
+        },
+        {
+          "headline": "Nvidia misses its 10-Q deadline and discloses a material weakness in internal controls",
+          "summary": "Nvidia asked the SEC for more time and expects to file by December 9. The board is still investigating CEO Jensen Huang's relationship with an executive at Megaspeed, a customer suspected of smuggling chips to China, and is reviewing possible export-control violations. Nvidia says its past financial statements contain no errors, but its filing blames senior management's 'tone at the top' and says investors should no longer rely on its earlier conclusion that its controls were effective.",
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" }
+          ]
+        },
+        {
+          "headline": "TSMC commits another $100 billion to Arizona as AI chip demand outstrips supply",
+          "summary": "At the groundbreaking for its fifth Phoenix fab, TSMC raised its total Arizona commitment to $265 billion, including at least two advanced-packaging plants. CEO C.C. Wei told the customers in attendance, 'I don't have any more wafers to share with you.'",
+          "sources": [
+            { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html" },
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" }
+          ]
+        }
+      ]
+    }
+  ]
+}
