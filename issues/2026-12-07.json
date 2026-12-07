@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-07",
+  "heading": "Monday, December 7, 2026",
+  "topLine": "Reuters reports that the NSA is weighing security clearances and first-look rights over AI labs' cryptography research, after Google, OpenAI and Anthropic paused that work at the agency's request.",
+  "coverage": { "start": "2026-12-06T15:06:57Z", "end": "2026-12-07T15:07:04Z" },
+  "sections": [
+    {
+      "name": "AI solves open problems",
+      "items": [
+        {
+          "headline": "Unconfirmed: Anonymous 4.5-million-line Lean proof claims resolution of singularities in positive and mixed characteristic",
+          "summary": "Mathematicians Bhargav Bhatt and János Kollár posted an anonymously sent Lean 4 codebase that claims to prove resolution of singularities and semistable reduction in positive and mixed characteristic, a decades-old open problem in algebraic geometry. They say only that it compiled on their machine over several days, claim no part in the mathematics, and do not vouch for the LLM-written expositions posted with it. The sender has not said who wrote it or whether AI was used. Nobody has yet confirmed that the formal statements match the intended theorems; HN commenters were split between calling it a landmark and doubting that it proves what it claims.",
+          "sources": [
+            { "name": "Bhatt (IAS)", "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50790089" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI tools & code",
+      "items": [
+        {
+          "headline": "Magnitude, an inference engine that splits models across GPU, RAM and SSD, gains about 1,000 GitHub stars in a day",
+          "summary": "Magnitude is an open-source engine from magnitudedev. It keeps a mixture-of-experts model's most-used experts in VRAM, the next tier in system RAM and the rest on NVMe SSD, so large models can run on ordinary Macs and PCs, and it plugs into agents such as OpenCode and Codex. It gained 1,026 stars in a day on GitHub trending and now has 11.3k.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/magnitudedev/magnitude" }
+          ]
+        },
+        {
+          "headline": "OpenUI, an open format for model-generated interfaces, trends on GitHub",
+          "summary": "OpenUI from thesys defines a compact, streaming-first language that models use to describe UI, then renders it as live components in React, Vue, Svelte, SwiftUI and other frameworks, or as native messages in Slack and Teams. The project claims it uses up to 67% fewer tokens than JSON. It gained 1,306 stars in a day on GitHub trending and now has about 20.2k.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/thesysdev/openui" }
+          ],
+          "image": { "url": "https://github.com/thesysdev/openui/raw/main/assets/demo.gif", "alt": "Demo of OpenUI streaming model output into live interface components" }
+        },
+        {
+          "headline": "Basalt, a local inference engine for Nvidia Blackwell GPUs forked from Strata, climbs GitHub trending",
+          "summary": "Basalt runs open models such as Qwen, DeepSeek, Gemma 4 and GLM locally on Blackwell cards and on DGX Spark, moves mixture-of-experts weights that don't fit in VRAM to system RAM, and serves OpenAI- and Anthropic-compatible APIs. It is a fork of Strata, the one-click local runner featured on Saturday. It gained 304 stars in a day and now has about 3.9k.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/jesdga95/basalt" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Research papers",
+      "items": [
+        {
+          "headline": "MiniMax details Sparse Attention 2, the attention design behind its 2.74-trillion-parameter M4",
+          "summary": "MiniMax's MSA2 shares a single key-value vector across 128 query heads and picks which blocks to attend to using cheap low-precision scoring. It computes that selection two layers early, so the KV cache can be fully offloaded during decoding. MiniMax reports a 4× smaller KV cache than M3 and an 8× speedup over its previous sparse attention for FP8 decoding. The takeaway is that long-context gains come from designing around real GPU bottlenecks rather than from cutting theoretical FLOPs alone. It was the second most-upvoted paper on Hugging Face today.",
+          "sources": [
+            { "name": "Hugging Face Papers", "url": "https://huggingface.co/papers/2612.07395" },
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.07395" }
+          ]
+        },
+        {
+          "headline": "ORGWorld: frontier agents pass most individual checks but rarely get through a full simulated workday",
+          "summary": "This benchmark gives an agent a nine-hour day at a simulated company, with 15 simulated colleagues, 106 tools, routine requests and a cross-department project. Across 18 models, the median model passes 84.9% of individual checks but only 9.8% of full workdays. Claude Fable 5.2 leads at 69.6% and 13 models finish fewer than 20%. Most failures are missed work, such as unannounced spreadsheet updates, rather than tool errors. It was the top paper on Hugging Face today.",
+          "sources": [
+            { "name": "Hugging Face Papers", "url": "https://huggingface.co/papers/2612.04464" },
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.04464" }
+          ],
+          "image": { "url": "https://arxiv.org/html/2612.04464v1/cost_latest.png", "alt": "ORGWorld full-workday success rate plotted against API cost per workday for 18 models" }
+        },
+        {
+          "headline": "LessWrong moderator spends about $850 trying to make the Pangram AI-text detector give a false positive and fails",
+          "summary": "Trying to claim Pangram's bounty for a pre-2020 human text it misflags as AI, Ruby ran more than 1,800 LessWrong passages from before 2023 plus pre-2020 poetry, cookbooks, manuals and legal text through the detector, and none were flagged. Pangram flagged 74% of 2026 posts by new users versus 6% by established users, which she attributes to real LLM use. The one weak spot she found was translated text, which is often machine-translated with LLMs. The post drew more than 200 points and 150 comments on HN.",
+          "sources": [
+            { "name": "LessWrong", "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50790598" }
+          ]
+        },
+        {
+          "headline": "After a refused jailbreak, models stay suspicious of the user, and researchers trace this to a small circuit",
+          "summary": "Hanyang University researchers show that across eight open-weight models, a refused harmful request makes the model more likely to refuse the same user's later harmless requests. They trace this to a few attention heads that read earlier user turns and push late-layer neurons toward refusal. The same 'suspicion' also helps block attacks that split a harmful goal into innocent-looking steps. That suggests over-refusal and this defence come from one mechanism, and the authors show the over-refusal can be reset without losing the protection.",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.07331" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Policy & industry",
+      "items": [
+        {
+          "headline": "Update: NSA weighs clearances and first-look rights over AI labs' cryptography research, Reuters reports",
+          "summary": "Two sources told Reuters the NSA is considering requiring government security clearances for AI-company staff doing sensitive cryptography work, limiting commercial users' ability to probe encryption with AI, and getting first look at significant AI code-breaking findings. Google, OpenAI and Anthropic have already paused such research at the agency's request. This follows Saturday's joint OpenAI–Anthropic disclosure that unreleased models had found weaknesses in widely used cryptography. Reuters could not establish whether the measures would be binding or who would enforce them.",
+          "sources": [
+            { "name": "Reuters", "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" },
+            { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50787397" }
+          ]
+        }
+      ]
+    }
+  ]
+}
