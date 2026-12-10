@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "heading": "Thursday, December 10, 2026",
+  "topLine": "Google DeepMind released AlphaFold Kinome, which predicts which kinases tag which protein sites across six species, and put more than 150 million predictions into the AlphaFold Database.",
+  "coverage": { "start": "2026-12-09T15:06:59Z", "end": "2026-12-10T15:07:00Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Anthropic launches Explore, a page for finding and remixing shared Claude artifacts",
+          "summary": "Explore, now in beta on web and desktop, lists the artifacts people have shared, such as dashboards and calculators, and \"Make your own\" gives you a private copy to change. Team and Enterprise companies get their own internal page, and there is a public one, which is not available in the EU or UK.",
+          "sources": [ { "name": "Claude", "url": "https://claude.com/resources/articles/explore-artifacts" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50829443" } ],
+          "image": { "url": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png", "alt": "The Explore page in Claude with a featured shared artifact" } },
+        { "headline": "Google lets AI Ultra subscribers use Gemini 4 inside third-party coding agents",
+          "summary": "In a pilot running until January 9, 2027, individual Ultra subscribers can use Gemini 4 Neon, Carbon and Hydrogen in Amp, Vercel's fx, Hermes Agent, OpenClaw, OpenCode, Pi and omp. The usage comes from a separate monthly allowance, and the connection is limited to inference. It is Google's answer to developers who want to use their subscription outside Google's own tools.",
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50830140" } ] },
+        { "headline": "OpenAI publishes per-query energy and water figures for ChatGPT and Codex",
+          "summary": "Using July 2026 data, OpenAI reports that a median query uses 0.33 Wh of electricity and 0.002 mL of water at the data center. The averages are much higher, at 2.9 Wh and 0.97 mL, because a long tail of heavy queries pulls them up. Counting the water used to generate the electricity adds a median 0.91 mL at US sites.",
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50828791" } ] }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "DeepMind's AlphaFold Kinome maps which kinases tag which protein sites, with early lab validation",
+          "summary": "The model is built on AlphaFold 3, and DeepMind says it beats wet-lab peptide screens at ranking which kinase phosphorylates a given site. A known kinase typically lands in the top 12 of 372, against the top 33 for peptide screens. It also predicted fission-yeast signaling without any yeast training data, and experiments with the Francis Crick Institute confirmed some of those predictions. The results are in a preprint and have not been peer-reviewed. More than 150 million predictions are now in the AlphaFold Database, free for non-commercial research.",
+          "sources": [ { "name": "Google DeepMind", "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50838361" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Meta releases Universal Brain Model, a single encoder for EEG, MEG, iEEG, fMRI and fNIRS",
+          "summary": "Meta pretrained the model on 113,000 hours of brain recordings. It released four checkpoints from 1.6M to 85M parameters under a non-commercial license, and says a 308M model is coming. Meta reports first place on every device type in NeuralBench (74 tasks), a benchmark Meta also publishes. It was a top Hacker News story, with 287 points.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "GitHub", "url": "https://github.com/facebookresearch/universal-brain" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50832741" } ],
+          "image": { "url": "https://raw.githubusercontent.com/facebookresearch/universal-brain/main/assets/hero_paper.webp", "alt": "Overview of the Universal Brain Model and its NeuralBench results across brain-recording devices" } },
+        { "headline": "Qwen-SVG: Alibaba's Qwen team represents images, video, text layout and audio as code",
+          "summary": "This Qwen research project writes every output as SVG-style markup plus a small JavaScript decoder. In one demo, 107 lines of code rebuild 73,168 samples of a clarinet recording. The repo reports no benchmark numbers and says SVG \"cannot yet capture the full complexity of the real world.\" It drew 187 points on Hacker News.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/QwenLM/Qwen-SVG" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50837516" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "MiniMax open-sources MiniMax Code, a coding-agent harness it says uses 57% fewer tokens than Claude Code",
+          "summary": "MiniMax ran its own M4 model through eight coding harnesses on 230 tasks. Success rates were similar, but token cost per task varied almost threefold, and MiniMax says its own MIT-licensed harness matches Claude Code's quality with 57% fewer tokens. The repo has about 2,900 stars (about 200 today) and is on GitHub trending.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/MiniMax-AI/minimax-code" }, { "name": "arXiv", "url": "https://arxiv.org/abs/2612.13801" } ],
+          "image": { "url": "https://github.com/MiniMax-AI/minimax-code/raw/main/docs/assets/technical-report-overview.png", "alt": "Overview of the MiniMax Code technical report's token, attention and leverage efficiency layers" } },
+        { "headline": "Hindsight, an open-source agent memory system, leads GitHub's daily trending list",
+          "summary": "The MIT-licensed project comes from Hindsight AI, formerly Vectorize, and gives agents retain, recall and reflect operations, self-hosted or as a cloud service. It gained 2,236 stars today, the most of any repo on the trending page, and now has about 69,000.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/hindsightai/hindsight" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "OpticsLab: the best LLM agent passes only about half of simulated optics lab experiments",
+          "summary": "The benchmark simulates 20 tabletop-optics topics with realistic imperfections, and grading is deterministic, with no LLM judge. Expert protocols solve 92–100% of instances. Of 18 models tested, the best, Claude Opus 5.5, passes about half under strict calibration and none on the hardest topic when building a setup from scratch. The takeaway: running real experiments is still far from solved for agents.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.13082" }, { "name": "HF Papers", "url": "https://huggingface.co/papers/date/2026-12-10" } ] },
+        { "headline": "An AI system finds exact structure in high-dimensional PDEs, solving 31 of 34 problems",
+          "summary": "Given only the problem statement, the system proposes simplifications such as separable products or substitutions, works out consequences that can be checked, and tests them against the equation. It found exact formulas or reductions to one-dimensional integrals for 31 of 34 PDEs with up to 100 dimensions, including elliptic, transport and eigenvalue problems. The authors claim this, and it has not been peer-reviewed.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.14471" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Nvidia's delayed 10-Q grows its risk factors from 3 to 11, including financial controls and guarantees for cloud partners",
+          "summary": "Nvidia again said its internal financial controls \"should no longer be relied upon\" and that export-compliance fines are \"reasonably possible and could be material.\" It also disclosed $118 billion in accrued guarantees to buy unsold capacity from struggling neocloud partners. The filing adds that lobbying against open-source models could hurt its pending $12.93 billion purchase of Hugging Face.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50831621" } ] }
+      ] }
+  ]
+}
