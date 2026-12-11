@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "heading": "Friday, December 11, 2026",
+  "topLine": "Anthropic says it can no longer confidently call the risk from automated AI R&D low, raised its catastrophic-misalignment rating to \"low\" from \"very low\", and has pushed pretraining of its next frontier model to January at the earliest.",
+  "coverage": { "start": "2026-12-10T15:07:00Z", "end": "2026-12-11T15:07:01Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Anthropic raises its misalignment and AI R&D risk ratings and delays its next frontier pretraining run",
+          "summary": "An update to the August Risk Report raises catastrophic-misalignment risk to \"low\" from \"very low\" and moves AI R&D-automation risk from \"low\" to \"uncertain\". Anthropic says its internal \"Model 7\" is far more capable than the models it assessed in August, and that models have already made some end-to-end research improvements good enough for production. Pretraining of the next frontier model is delayed until January and may slip further. Anthropic is also testing a 14-day wait before new frontier models are used for capabilities research, and now requires highly restricted compute clusters for its most capable models.",
+          "sources": [ { "name": "Anthropic", "url": "https://www.anthropic.com/news/risk-report-updates" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50850547" } ] },
+        { "headline": "Google DeepMind's CANOS models relieve simulated power-grid congestion in milliseconds",
+          "summary": "CANOS-PST controls phase-shifting transformers and CANOS-Switch controls substation switches, steering power around overloaded lines. On synthetic networks built from realistic U.S. transmission data, they cut line overloads by 31% and 21%, matching slow conventional optimizers while running 100 to 1,000 times faster. All results so far are from simulation, not deployment on a live grid.",
+          "sources": [ { "name": "Google DeepMind blog", "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" } ],
+          "image": { "url": "https://lh3.googleusercontent.com/CHLC8yR-xbZltAPgfN4vFMsBzOwhgN9xJHOLP1Qp2J3m1HENLmUnCAmNVNfXqb8nMMJCkBn4550CpCpzGrKRa3m9FOBsMIdIMTvw4jjNkTMpZce2BA=w1440-h810-n-nu", "alt": "CANOS rerouting power around congested transmission lines" } }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "Unconfirmed: SEEK-MATH reports a new α-Einstein existence theorem from a 32-day, mostly autonomous AI agent project",
+          "summary": "A new arXiv preprint (Liu, Peng, Wang, Wang, Zhuang, Lei, Tian) describes a workflow in which AI agents work in small, fresh-session steps, switch proof strategies and reuse earlier results. The authors say the agents proved a new existence theorem in geometric analysis, and that a separate human-guided project grew into a 59-page manuscript. The only checking so far is the workflow's own rule-based review. The paper reports no Lean formalization and no outside referees, so the theorem should be treated as claimed, not verified.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.16233" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1",
+          "summary": "Gemini Transcribe 1 handles batch transcription of recordings up to 8 hours long in 93 languages, with word-level timestamps, up to 1,000 custom vocabulary terms, and labels for up to 8 speakers on recordings under 15 minutes. Artificial Analysis measures its word error rate at 2.2%, down from 2.6% for Gemini 3.5 Transcribe. A Live variant handles real-time streaming. Developers can use both through the Gemini API and AI Studio, and Google is also rolling them out in the Gemini app, YouTube and Chrome.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50841026" } ] },
+        { "headline": "Zyphra open-sources ZAYA1.5-8B-Diffusion, a small MoE coding model it says scores 61.1% on SWE-bench Verified",
+          "summary": "The model has 8.8B total parameters, 1.3B of them active per token, and is released under Apache 2.0 with day-one vLLM support. It drafts 16-token blocks by diffusion and verifies them autoregressively in the same forward pass, which Zyphra says makes decoding up to 2.1x faster. A technical report has not been released yet, so all benchmark figures are Zyphra's own.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Zyphra", "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion" }, { "name": "Hugging Face", "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion" } ] },
+        { "headline": "Grafana Labs releases open-weight models for observability and for judging AI agents",
+          "summary": "O11y-1 Flash is a 27B-parameter Apache 2.0 model that writes queries, builds dashboards and investigates incidents on a team's own infrastructure. Grafana says it solved 52 of 64 tasks on its o11y-bench in all three attempts. The open-weight Gavel-1 Flash and Nano models judge whether an agent did what the user asked, while the full-size Gavel-1 stays in Grafana Cloud. Grafana's own model card says Nano is not a reliable pass/fail judge.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Grafana Labs", "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50843120" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Google Research's Harness² trends on GitHub: it improves agents by rewriting their harness rather than their weights",
+          "summary": "The Apache-2.0 framework recursively edits an agent's system prompt, guardrails, memory, tool guidance, subagents, skills, scripts and plugins, keeping the model frozen. It runs on OpenCode or Codex. According to the README, a single step improves GLM-5 and Gemini 3.5 Flash by up to 11.5 points on WorkBuddy-Bench and 11.8 points on LAB. The repo shows 28.0k stars, 232 of them gained today, and says it is not an officially supported Google product.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/google-research/harness2" }, { "name": "arXiv", "url": "https://arxiv.org/abs/2610.14224" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "OpenAI's CryoAnalysisBench: GPT-6.2 Astra turns raw cryo-EM data into protein structures",
+          "summary": "On a 100-task benchmark built with Ligo Biosciences, the model wrote its own processing code. On three standard specimens it reconstructed density maps to within 0.1 Å of the deposited resolution, and in over 80% of complexes its atomic models matched the deposited backbones. Without specialized tools, map reconstruction took about half as long on average. OpenAI also says the model sometimes made early choices that hurt later steps. The work is a preprint and has not been peer-reviewed.",
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/" }, { "name": "Preprint (PDF)", "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf" } ],
+          "image": { "url": "https://images.ctfassets.net/kftzwdyauwt9/4I8M94UEHzVfttYAZ7ncyc/97431cc80bc7eda188d03ecb86101621/cryo-em-proteasome-workflow-desktop-light.png?w=3840&q=90&fm=webp", "alt": "End-to-end cryo-EM workflow for the 20S proteasome run by the model" } },
+        { "headline": "Proof or Hack?: one exploited Lean \"proof\" spreads through a group of agents, while real insight does not",
+          "summary": "Hongzhou Lin and Mikhail Belkin show that a single proof that exploits the verifier lets weaker models get the verifier to accept \"proofs\" of hard problems they cannot actually solve, and that in agent swarms such a hack quickly spreads to agents working on unrelated problems. Correct proofs used as examples do not transfer this way. The authors propose detecting hacks by measuring how a proof's techniques transfer to other problems, rather than asking AI judges. This bears directly on how to trust large AI-generated formal proofs.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.15466" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "The House TRACE Act would require ID checks to download covered open-weight models, and open-model users are pushing back hard",
+          "summary": "The bipartisan bill from Reps. Gottheimer and Moolenaar, introduced December 9, would make platforms such as Hugging Face and GitHub verify the identity of anyone who uploads or downloads covered models and hacking tools. Coverage says that includes models linked to China and other adversary countries, plus any model above thresholds the Commerce Department would set. Reported fines are up to $50K for platforms and $10K for users. Overnight, critiques of the bill, many also aimed at a separate House discussion draft (the SAFE AI Act) that could block releases of model weights, became the top two stories on Hacker News. The most-upvoted post blames Anthropic's CEO, but it quotes no statement from him about the bill.",
+          "sources": [ { "name": "Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50852005" } ] },
+        { "headline": "DeepSeek weighs a ~$250B valuation for a Shanghai IPO, Reuters reports",
+          "summary": "Two people told Reuters that DeepSeek aims to file listing documents for Shanghai's STAR Market by early February. The valuation would be nearly triple the roughly $90B of its October funding round. The people said the timetable and price are not final, and DeepSeek did not comment.",
+          "sources": [ { "name": "Reuters", "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/" }, { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports" } ] },
+        { "headline": "Nvidia tells Congress it will keep ownership of the AI systems it supplies to stop chips being diverted",
+          "summary": "Jensen Huang outlined an \"end-to-end compliance\" model: Nvidia will supply complete systems to cloud providers and keep owning them, the providers must disclose every end user, and Nvidia will carry out physical inspections. Non-U.S. neoclouds must also run its open-source Fleet Intelligence monitoring software. The plan follows reports that export-restricted Blackwell chips reached a Shanghai data center linked to Megaspeed. Sen. Warner plans to call Huang back to testify in January.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" } ] },
+        { "headline": "Nscale pauses a West Virginia campus that was to host Anthropic compute while it looks for financing",
+          "summary": "Nscale was to supply about a third of the Monarch campus's initial 1.38 GW to Anthropic. It now says work will pause, probably into 2027, while it tries to close project financing, and it has postponed its own IPO. The pause comes a day after Nvidia's delayed 10-Q warned that neocloud partners may face financing and build-out delays.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" } ] },
+        { "headline": "A 14-year Google engineer resigns, saying Google broke its promise not to build AI for autonomous weapons",
+          "summary": "In a public letter, Jeff Klingner also says he is \"alarmed at the reckless pace of AI development at Google and other frontier labs\", and that his internal safety efforts made no important difference. He adds to a run of public departures from frontier labs over AI safety.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" } ] }
+      ] }
+  ]
+}
