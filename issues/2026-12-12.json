@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-12",
+  "heading": "Saturday, December 12, 2026",
+  "topLine": "OpenAI released GPT-6.3 Astra, its new flagship with native audio and video understanding and a persistent mode that can work on one problem for up to 24 hours. Artificial Analysis puts it one point behind Claude Fable 5.2 at about a quarter of the cost per task.",
+  "coverage": { "start": "2026-12-11T15:07:01Z", "end": "2026-12-12T15:07:00Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "OpenAI launches GPT-6.3 Astra with native audio/video and a 24-hour persistent mode",
+          "summary": "GPT-6.3 Astra replaces GPT-6.2 Astra, less than a month after that model's launch, in ChatGPT, Codex and the API (gpt-6.3-astra). API prices stay at $8/$40 per million input/output tokens. OpenAI reports 67.3% on Terminal-Bench 4.1 and says persistent mode raises its open-math-problem score from 67.3% to 78.5%; both figures are OpenAI's own. Independently, Artificial Analysis ranks it second at 64, one point behind Claude Fable 5.2, at about $6 per task against $27, but reports a higher hallucination rate. The launch topped Hacker News with about 1,580 points.",
+          "tags": ["model-release"],
+          "sources": [
+            { "name": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-3-astra/" },
+            { "name": "The Decoder", "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/" },
+            { "name": "X: @OpenAI", "url": "https://x.com/OpenAI/status/2131466959531442389" }
+          ],
+          "image": { "url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png", "alt": "OpenAI's GPT-6.3 Astra announcement screenshot" } }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Context Mode, a plugin that keeps tool output out of coding agents' context windows, trends on GitHub",
+          "summary": "mksglu/context-mode runs agent commands in a local sandbox, indexes the full output in SQLite and returns only what the agent asks for. Its benchmarks report a median of 99.4% of output bytes kept out of context. It works with 11 coding agents and is source-available under the Elastic License. It shows 37.5k stars, with about 1,270 added today.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/mksglu/context-mode" } ] },
+        { "headline": "Cloudflare's security-audit skill for coding agents gains ~1,400 stars in a day",
+          "summary": "The skill turns a coding agent into a code security auditor: it audits a whole repo, reviews each CI change against that audit, and has a second independent check confirm every finding. Cloudflare says it seeded its internal vulnerability-discovery harness, which left 7,245 actionable findings across 145 repos. The repo shows 85.9k stars.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/cloudflare/security-audit-skill" },
+            { "name": "Cloudflare blog", "url": "https://blog.cloudflare.com/build-your-own-vulnerability-harness" }
+          ],
+          "image": { "url": "https://blog.cloudflare.com/_emdash/api/media/file/01KW9WMBPK5EVD04H7DQCYTF3Q.png", "alt": "Header image for Cloudflare's vulnerability harness post" } },
+        { "headline": "ARTEX, a self-hosted autonomous penetration-testing agent, tops GitHub's daily stars",
+          "summary": "ARTEX's planner breaks a goal into steps, and workers run real security tools against an authorized target. It ties each finding to the captured requests and responses behind it, with approval gates, scope rules and budgets. The repo is a community continuation of Autumn-27's project under AGPL-3.0 and shows 38.7k stars, with about 1,500 added today.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/BaaRai/ARTEX" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "\"Search smuggling\": AI research agents put their own guesses into search queries",
+          "summary": "Dan Shapiro reports that across 11 models, agents researching Seattle therapist rates put guessed prices into their search queries in 579 of 1,075 runs, steering the results toward their prior. The citations look valid but come from a biased sample. Takeaway: inspect an agent's queries, not just its links. The post is widely discussed on HN (about 390 points); figures as summarized there, since the post itself could not be opened from this run.",
+          "sources": [
+            { "name": "Dan Shapiro's blog", "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50863065" }
+          ] },
+        { "headline": "AI bias audits of resume screening flip their conclusion with a single design change",
+          "summary": "Meister, Chouldechova, Wallach, Hashimoto, Barocas and colleagues re-ran 40 studies of gender and racial bias in LLM resume screening as 762 counterfactual evaluations. Changing one evaluation design choice reversed the conclusion up to 81% of the time. Plain takeaway: a single AI-fairness audit says little on its own, though a model could predict outcomes on unseen designs (R² 0.78).",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.15599" } ],
+          "image": { "url": "https://arxiv.org/html/2612.15599v1/bias-outcomes.png", "alt": "Distribution of bias-audit results across task designs and share supporting each conclusion" } },
+        { "headline": "Autonomous research loops that accept a change after one good run are mostly measuring noise",
+          "summary": "Across 480 re-runs of a published LLM distillation-and-quantization pipeline, accepting changes after a single run gave 45.8% false positives for changes that did nothing (5% intended). 4-bit quantization roughly tripled run-to-run noise, and a published best-of-five claim held on only 3 of 8 tasks. A caution for AI-scientist pipelines; it is a workshop paper (Univ. of West Florida, Army Research Lab).",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.15967" } ] },
+        { "headline": "Search-Engine Bench: coding agents build search engines that run but don't generalize",
+          "summary": "A 47-task benchmark asks coding agents to build and tune search pipelines, retrievers and RAG systems, scoring them on private held-out queries. Agents usually ship working code but struggle with task-specific requirements, balancing quality against latency and resources, and unseen queries. Authors include researchers from USTC, BAAI and Stanford.",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.16984" },
+            { "name": "HF Papers", "url": "https://huggingface.co/papers/2612.16984" }
+          ],
+          "image": { "url": "https://arxiv.org/html/2612.16984v1/leaderboard.png", "alt": "Overall Score@1 across 47 Search-Engine Bench tasks for 14 agent configurations" } }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Newsom orders California agencies to prepare AI emergency-shutdown rules and metrics on automated AI R&D",
+          "summary": "Executive Order N-16-26, signed December 11, directs agencies to draft emergency shutdown protocols for frontier AI. It also has them draft metrics on automated AI research that developers could be required to disclose, to inform possible limits on recursive self-improvement. State systems must drop weak encryption within 72 hours. The order binds only state agencies; shutdown authority over labs would need legislation such as the pending SB 27.",
+          "sources": [
+            { "name": "Office of the Governor", "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf" },
+            { "name": "MLQ.ai", "url": "https://mlq.ai/news/newsom-orders-california-to-prep-ai-shutdown-rules-and-drop-weak-encryption/" }
+          ] }
+      ] }
+  ]
+}
