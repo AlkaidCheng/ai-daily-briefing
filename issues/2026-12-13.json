@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "heading": "Sunday, December 13, 2026",
+  "topLine": "OpenAI posted 12 new manuscripts from an unreleased internal model that claim proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis. MIT's Andrew Sutherland reports that the Lean proofs for the ERH and abc results pass every check, but no mathematician has yet confirmed that the papers are correct.",
+  "coverage": { "start": "2026-12-12T15:07:00Z", "end": "2026-12-13T15:11:21Z" },
+  "sections": [
+    {
+      "name": "AI solves open problems",
+      "items": [
+        {
+          "headline": "OpenAI claims proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis",
+          "summary": "OpenAI added 12 manuscripts to its openai/math repo, all produced by an unreleased internal model and none peer-reviewed. Eight build an 'arithmetic tensor geometry' for transcendence, with claimed proofs of Schanuel's conjecture, the Mumford–Tate conjecture for abelian varieties and the algebraic independence of odd zeta values. Three are Diophantine results, among them the abc conjecture with explicit bounds, and one claims the extended Riemann hypothesis for Dedekind zeta functions, which includes the classical Riemann hypothesis. The changelog notes that Anthropic's Levent Alpöge announced Claude-assisted results on the same abc and ERH problems on December 7. The abc paper drew 586 points on Hacker News.",
+          "sources": [
+            { "name": "openai/math changelog", "url": "https://github.com/openai/math/blob/main/history.md" },
+            { "name": "abc preprint README", "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50867875" }
+          ]
+        },
+        {
+          "headline": "Sutherland's independent Lean checks pass for OpenAI's ERH and abc proofs, but whether they prove the right statements is still open",
+          "summary": "MIT's Andrew Sutherland used Claude Code to check OpenAI's Lean proofs. The ExtendedRiemannHypothesis and HeckeArtin challenges compile with zero errors: about 1,081 modules and 200,000 lines on top of Mathlib, using only the three standard axioms, and independent kernel replays accept them. The Decoder reports that several abc variants also passed. One other statement failed a comparison test. Sutherland notes that whether the Lean statements match what the papers claim is 'a separate question, not settled by these checks.' Mathematician Abhishek Saha called the ERH proof 'a psychedelic dream conjured up by a superhuman AI.'",
+          "sources": [
+            { "name": "Sutherland's verification page (MIT)", "url": "https://math.mit.edu/~drew/erh/" },
+            { "name": "The Decoder", "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Models & open-source",
+      "items": [
+        {
+          "headline": "ACE Music releases V1 Flash, an open-weight text-to-song model that runs on an 8 GB laptop GPU",
+          "summary": "ACE Music V1 Flash is a local-inference edition of ACE Music v1. It pairs a 2B looped-transformer language model, built on Qwen3.5 2B, with a 2B DiT and an audio decoder, and generates full songs faster than real time on every machine tested. The code is Apache-2.0, and the weights use a custom community license. Benchmark numbers are self-reported: 83.28 on WildSongBench against 83.94 for the closed Mureka 9, and a 3:40 song in 55 seconds on an RTX 5090. The repo had 1.8k GitHub stars and 36 points on Hacker News.",
+          "tags": ["model-release"],
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash" },
+            { "name": "Hugging Face", "url": "https://huggingface.co/ACE-Music" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50874344" }
+          ],
+          "image": { "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/raw/main/docs/images/overview.png", "alt": "Overview of the ACE Music V1 Flash local song-generation pipeline" }
+        }
+      ]
+    },
+    {
+      "name": "AI tools & code",
+      "items": [
+        {
+          "headline": "LangBot, an open-source platform for running AI agents in Discord, Slack, Telegram and WeChat, trends on GitHub",
+          "summary": "LangBot gained about 813 stars in a day on GitHub's Python trending list, for about 24k in total. The project lets developers deploy LLM agents with tool calling and multimodal input across a dozen chat platforms, and includes an MCP server so coding agents can operate it. Its December releases added workflows and scheduled tasks in beta.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/langbot-app/LangBot" },
+            { "name": "GitHub trending (Python)", "url": "https://github.com/trending/python?since=daily" }
+          ]
+        }
+      ]
+    }
+  ]
+}
