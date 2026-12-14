@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "heading": "Monday, December 14, 2026",
+  "topLine": "DeepSeek released V4.1-Flash-1214, an MIT-licensed open-weight update that adds computer use and is the first DeepSeek model it says was trained partly on Huawei Ascend chips.",
+  "coverage": { "start": "2026-12-13T15:11:21Z", "end": "2026-12-14T15:06:55Z" },
+  "sections": [
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "DeepSeek releases V4.1-Flash-1214 with computer use, trained on Nvidia and Huawei Ascend 950DT chips",
+          "summary": "The updated 763B-parameter MoE model is live on DeepSeek's app and API and as MIT-licensed weights on Hugging Face. It adds background computer use that works with Claude Code, Codex and OpenCode, plus parallel tool calls. DeepSeek reports 83.3 on OSWorld V2.1 and 61.1 on Terminal-Bench 4.1, and its own table shows it still trailing GPT 6.2 Sol and Claude Opus 5.5 on research math. This is the first time DeepSeek has named Huawei hardware in a training statement, and it hasn't said how training was split between the two chip families. The release drew 676 points on HN.",
+          "tags": ["model-release"],
+          "sources": [
+            { "name": "DeepSeek API docs", "url": "https://api-docs.deepseek.com/zh-cn/updates/" },
+            { "name": "Hugging Face", "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50889013" }
+          ],
+          "image": { "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/resolve/main/assets/dsv41_pareto.png", "alt": "DeepSeek's chart of performance vs. wall-clock time on DeepSWE and Terminal-Bench 4.1" } }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "HeyGen's HyperFrames, an open-source HTML-to-video editor for coding agents, tops GitHub trending",
+          "summary": "HyperFrames renders HTML, CSS and JavaScript animations into deterministic MP4s using headless Chrome and FFmpeg. It ships skills so agents like Claude Code and Codex can write video compositions. The Apache-2.0 repo gained about 2,700 stars in a day and now has roughly 103k.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/heygen-com/hyperframes" },
+            { "name": "GitHub trending", "url": "https://github.com/trending?since=daily" }
+          ],
+          "image": { "url": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp", "alt": "HyperFrames Studio editor interface" } },
+        { "headline": "Google's Antigravity CLI rewrites background-task logs every second, writing 287 GB in 3.5 hours",
+          "summary": "A month-old bug report caught attention on HN (215 points): an unread background command made the coding agent rewrite its full 25 MB output log about once a second. Commenters report it still happens on version 1.5.30. A Google maintainer labeled and self-assigned the issue on Dec 14, but there's no fix yet. This is worth checking if you run the agent on an SSD.",
+          "sources": [
+            { "name": "GitHub issue", "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50888073" }
+          ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "An independent audit finds no serious meaning mismatches in Anthropic's autonomous Lean formalization of Fermat's Last Theorem",
+          "summary": "Jim Woodcock audited whether the intermediate definitions and statements in Anthropic's AI-produced Lean proof actually say what the mathematics intends. He found no severity-3 or 4 problems in 85 cases, only minor legibility and provenance issues, and Gemini largely agreed when it re-checked a subset. Woodcock notes that this was author-supervised rather than independent human replication. The question matters right now, as labs push Lean-checked claims on abc and Riemann-type conjectures.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.17398" } ] },
+        { "headline": "RSI-Compass: a benchmark for whether AI research agents can improve themselves",
+          "summary": "The suite runs 2–8 hour containerized research tasks and keeps the self-improvement loop separate from them. It finds that an outer self-improvement loop reliably helps on long tasks, enough for a mid-tier agent to match stronger static frontier systems. Naive self-evolution is brittle, though, and transfers badly when the model is scaled up.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.18769" }, { "name": "HF Papers", "url": "https://huggingface.co/papers/date/2026-12-14" } ],
+          "image": { "url": "https://arxiv.org/html/2612.18769v1/fig1_teaser.png", "alt": "RSI-Compass compared with prior benchmarks: an inner research loop and an outer evolution loop across three tiers" } },
+        { "headline": "PowerRL: concave rewards stop RL-trained models from neglecting lagging objectives",
+          "summary": "Andrea Zanette's group argues that linearly combining rewards (e.g. accuracy vs. cost) gives no extra push to an objective that falls behind. Swapping in concave power utilities fixes this, letting one model learn several user preference settings in a single run. It beats task-specific baselines on all seven benchmarks tested.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.17821" } ] },
+        { "headline": "A \"Self-Awareness Index\" measures how well models predict their own behavior",
+          "summary": "Across 18 frontier models, models often get the direction of their own behavioral differences right even when their numerical predictions are off. Skill at this carries over across behaviors, which the authors argue makes self-prediction a distinct property worth evaluating.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.18003" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "UK PM Burnham takes a push for safety evaluators embedded inside AI labs to the Miami G20",
+          "summary": "As the G20 summit opens (Dec 14–15), Britain wants backing for independent assessors who would monitor frontier models during training. It also wants a global safety agreement, the \"Manchester Compact\", by November 2027, when it holds the presidency. President Trump has opposed most AI rules, so US support is uncertain.",
+          "sources": [
+            { "name": "Semafor", "url": "https://semafor.com/article/12/13/2026/calls-to-regulate-ai-build-globally" },
+            { "name": "Investing.com", "url": "https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778" }
+          ] },
+        { "headline": "Microsoft's Brad Smith urges the incoming Congress to move faster on binding AI rules",
+          "summary": "Smith wants federal law behind frontier-AI oversight, giving the government enforcement authority and setting clear rules for industry, \"before the accident happens.\" The call comes as Democrats prepare a committee on AI guardrails for 2027.",
+          "sources": [ { "name": "Bloomberg via Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-calls-congress-move-182535720.html" } ] }
+      ] }
+  ]
+}
