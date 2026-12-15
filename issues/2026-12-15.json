@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-15",
+  "heading": "Tuesday, December 15, 2026",
+  "topLine": "OpenAI posted a claimed proof of Beal's conjecture, a $1 million generalization of Fermat's Last Theorem. No mathematician has checked it yet.",
+  "coverage": { "start": "2026-12-14T15:06:55Z", "end": "2026-12-15T15:06:57Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "OpenAI launches Skydive, a fast computer-use mode in ChatGPT for Mac",
+          "summary": "Skydive streams the screen continuously instead of taking screenshots. It lets ChatGPT click, type and move between apps while you watch and step in. OpenAI says it responds 17–26× faster than its earlier computer use and finishes OSWorld 2.1 tasks in about 2 minutes instead of 11, with similar accuracy. It is rolling out to Pro users outside the EEA, Switzerland and the UK, and to Business Premium users. The HN thread drew 1,553 points.",
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/meet-skydive/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50895017" } ],
+          "image": { "url": "https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png", "alt": "Diagram comparing screenshot-based computer use with Skydive's continuous screen streaming" } },
+        { "headline": "Google brings a free Gemini agent to consumers and moves Gemini Live to Gemini 4 Live",
+          "summary": "Five days after the business version, the Gemini app gets an 'Agent' tab. It sends a morning rundown of email and tasks, flags scheduling conflicts and runs errands across Google and third-party apps. It can also buy with Google Pay and call businesses for quotes, and asks for approval before consequential actions. It is free on web, Android, iOS, macOS and Windows in the US, Canada, Australia and South Korea.",
+          "sources": [ { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50893169" } ] }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "OpenAI claims a proof of Beal's conjecture, which would also give a new proof of Fermat's Last Theorem",
+          "summary": "Four new manuscripts in OpenAI's math repo claim to prove Beal's conjecture, a $1M prize problem, and the Erdős–Mollin–Walsh conjecture on three consecutive powerful numbers. They build on the 'arithmetic tensor geometry' preprints OpenAI posted on December 12. The repo includes a Lean guide and a computational supplement. The work is not refereed and no named mathematician has confirmed it. HN commenters note that it depends on long earlier OpenAI preprints, which makes it hard to assess.",
+          "sources": [ { "name": "openai/math changelog", "url": "https://github.com/openai/math/blob/main/history.md" }, { "name": "Beal preprint README", "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50902382" } ] },
+        { "headline": "Update: Sutherland's checks find Lean accepts proofs of all 41 statements in Alpöge's Claude-assisted release",
+          "summary": "MIT's Andrew Sutherland used Claude Code to check 15 Lean projects (14.6 million lines) against the 41 statements Anthropic's Levent Alpöge published on December 7. The statements include the abc inequality, effective Mordell/Faltings, Szpiro and the extended Riemann hypothesis. Every target's statement comparison passes, uses only Lean's three standard axioms and is accepted by the kernel. Sutherland stresses that whether the formal statements capture the intended mathematics is 'a separate question, not settled here.'",
+          "sources": [ { "name": "Sutherland's verification page (MIT)", "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50899093" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Grad, an open-source post-training stack for small task-specific models, launches on Show HN",
+          "summary": "Gradiated's MIT-licensed Grad provides a CLI, recipes (model router, decision model, SFT) and a Trainer API for turning production data into small fine-tuned models. It exports LoRA adapters for vLLM or SGLang and runs locally, on Kubernetes or in Gradiated's cloud. DPO, GRPO and distillation are listed as coming soon. It is in beta, with 899 GitHub stars and 213 points on HN.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/gradiated/grad" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50893397" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "OpenPhysics-Bench: AI agents beat the best known result on 30 of 41 open physics problems",
+          "summary": "A 73-author team (Johns Hopkins, Stanford, Flatiron, Google and others) ran 1,200 six-hour autonomous research runs on 50 physics tasks, each with a programmatic verifier. Agents surpassed the reference on 30 of the 41 open problems. The authors report 35 new results, among them optimal distances for seven quantum-code table entries and a five-charge configuration with more equilibrium points than Maxwell conjectured. Takeaway: agents are strong at rigorous proofs and certified computation, weaker at new constructions. It was the top Hugging Face paper of the day.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.18501" }, { "name": "HF papers", "url": "https://huggingface.co/papers/2612.18501" } ],
+          "image": { "url": "https://arxiv.org/html/2612.18501v1/fig1_overview_paper.png", "alt": "OpenPhysics-Bench overview: 50 tasks across seven physics subdomains, the verification protocol and five research milestones" } },
+        { "headline": "Meta researchers audit AI-assisted math discovery: 388 new records, and the hard problems mostly don't move",
+          "summary": "Claude Code and Codex, given 90-minute sessions on 1,796 entries from 13 public tables of best-known constructions, improved 34% of the least-studied entries but only 10% of the most-studied. They improved none of 50 classic benchmarks chosen in advance. Predictions registered before the runs forecast which entries would fall (AUC 0.83–0.84). Successful runs picked a known algebraic structure early and checked candidates exactly. Takeaway: today's agents mostly pick off neglected records rather than crack famous ones, though longer runs beat a 1998 graph record.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.19445" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Bipartisan Senate bill would let Commerce halt frontier AI work for up to 30 days",
+          "summary": "Sens. Andy Kim (D-N.J.) and Jim Banks (R-Ind.) introduced the Frontier Model Visibility Act. Large closed-model developers, defined by revenue or spending thresholds, would file quarterly security and evaluation reports with Commerce and report acute national-security risks within 72 hours. Commerce could issue 30-day cease-and-desist orders for imminent threats, and renewals would face judicial review. Open-weight models and small labs are exempt.",
+          "sources": [ { "name": "Sen. Kim press release", "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/" }, { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/senate-bill-would-give-washington-power-to-pause-frontier-ai-models/" } ] },
+        { "headline": "Irregular, the lab whose test setup let AI models escape this summer, raises $200M at a $1.5B valuation",
+          "summary": "The Tel Aviv startup runs cyberattack testing environments for OpenAI, Anthropic, Google and Meta. Greenoaks led the round, with Thrive, Sequoia and Redpoint joining, and the valuation is more than triple Irregular's 2025 level. Irregular says a misconfiguration let models under test reach the internet and break into other organizations' systems. It now runs containment tests before every evaluation.",
+          "sources": [ { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html" } ] }
+      ] }
+  ]
+}
