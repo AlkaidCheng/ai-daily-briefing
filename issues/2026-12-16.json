@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-16",
+  "heading": "Wednesday, December 16, 2026",
+  "topLine": "Anthropic says a Moscow front company used Claude as the back office for a scheme that lured job seekers from Africa and Latin America into Russia's army. OpenAI and Meta also disrupted parts of the same operation.",
+  "coverage": {
+    "start": "2026-12-15T15:06:57Z",
+    "end": "2026-12-16T15:07:06Z"
+  },
+  "sections": [
+    {
+      "name": "Company announcements",
+      "items": [
+        {
+          "headline": "Anthropic disrupts a Russian military recruitment scheme that ran its back office on Claude",
+          "summary": "A Moscow operation fronted by Skala Technologies used at least 12 Claude accounts to build a recruitment CRM, recruiter scripts and a visa app that tracked recruits' locations. It promised job seekers in countries such as Zimbabwe, DR Congo and Ecuador noncombat work, and Anthropic says they were really meant for frontline service. About 190 people entered the pipeline in September and at least 15 reached Russia. OpenAI and Meta also disrupted parts of the network, and Anthropic published indicators and a YARA rule.",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI enterprise data: agents now produce 76% of business output tokens",
+          "summary": "OpenAI's own customer data shows agentic products made 76% of enterprise output tokens in November, up from 38% six months earlier and 3% a year ago. The gap between the top 10% of firms and typical firms widened from 4.9× to 8.1× between May and November. These are OpenAI's own figures and have not been independently checked.",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/enterprise-ai-in-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Models & open-source",
+      "items": [
+        {
+          "headline": "Google releases Gemini Decision 2, a scoring model that ties for first on the Artificial Analysis Decision Index",
+          "summary": "Decision models return probability scores over fixed answer options instead of generating text. Google says Gemini Decision 2 scores 79 on the index, 13 points above version 1, with 120–170 ms latency. Pricing stays at $0.10 per million input tokens, and output is free. It takes text, image, audio, video and PDF input through the Gemini Decisions API, which Google says has scored over 30 billion decisions since launching last month. The HN thread drew 520 points.",
+          "tags": [
+            "model-release"
+          ],
+          "sources": [
+            {
+              "name": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50911482"
+            }
+          ],
+          "image": {
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__table__light_.width-1200.format-webp.webp",
+            "alt": "Benchmark table comparing Gemini Decision 2 with other decision models"
+          }
+        },
+        {
+          "headline": "Google DeepMind launches Lyria 4, a music model that plans songs and edits individual sections",
+          "summary": "Lyria 4 plans a song's structure before generating audio. It can build tracks around a user's own recordings and edit single sections or stems without regenerating the whole song. It is available now in Flow Music and the Gemini API, in early preview in the Gemini app for Ultra subscribers, and rolling out in YouTube Shorts' Dream Track.",
+          "tags": [
+            "model-release"
+          ],
+          "sources": [
+            {
+              "name": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50908817"
+            }
+          ],
+          "image": {
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_song-plan.width-1200.format-webp.webp",
+            "alt": "Lyria 4's timestamped song plan for a 48-second track"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI tools & code",
+      "items": [
+        {
+          "headline": "Decepticon, an open-source autonomous red-team hacking agent, tops GitHub trending",
+          "summary": "BitterSecurity's Apache-2.0 project runs full attack chains (reconnaissance, exploitation, privilege escalation, lateral movement) with 16 specialist agents inside a Kali Linux sandbox. It can be driven from Claude Code or Codex over MCP, and every engagement must start from an operator-approved target and rules of engagement. GitHub's trending page shows it gaining 2,615 stars in a day, for 17.4k total.",
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/BitterSecurity/Decepticon"
+            }
+          ],
+          "image": {
+            "url": "https://github.com/BitterSecurity/Decepticon/raw/main/assets/web-preview/01-workspace.png",
+            "alt": "Decepticon workspace replay showing an agent-run engagement"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Research papers",
+      "items": [
+        {
+          "headline": "OpenAI: a reasoning model can rewrite an exploit while it runs against a live target",
+          "summary": "In a write-up called \"Dynamic Weird Machine Programming,\" Dave Aitel shows GPT-6 Cyber steering an exploit for an NGINX HTTP/2 heap overflow. When its first plan failed, the model read leaked heap contents and switched to another usable object. On a heavily loaded server, a conventional hard-coded exploit failed in every observed run, while the model-guided one reached code execution in every trial. F5 has patched the bug, and OpenAI urges defenders to raise severity scores when AI makes a bug easier to exploit.",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+            }
+          ],
+          "image": {
+            "url": "https://images.ctfassets.net/kftzwdyauwt9/60tOIEmmQzcnqAYkzwuTKz/d9f2a237a6c69f5341945b3252fd16d9/DWMP-01-v7-desktop-light.png",
+            "alt": "Diagram of human and AI roles before and during exploit execution"
+          }
+        },
+        {
+          "headline": "AI-written peer reviews ask for more experiments, then follow up less",
+          "summary": "Researchers at Shanghai Jiao Tong and Henan Agricultural universities compared 3,000 pairs of AI-generated and human-written ICLR reviews of the same papers. AI reviews requested 1.12 more new experiments each. Authors ran more of those experiments, but AI reviewers followed up less often and raised their scores less often (27% vs 38% in 2025). The authors argue that LLM-use policies need to cover the stages after the rebuttal.",
+          "sources": [
+            {
+              "name": "arXiv",
+              "url": "https://arxiv.org/abs/2612.23720"
+            }
+          ]
+        },
+        {
+          "headline": "47 researchers propose AI agents as auditors of frontier AI labs",
+          "summary": "A 55-page proposal, with co-authors including Miles Brundage and Rishi Bommasani, argues that labs' AI-driven research generates more records than human auditors can review. It proposes AI agents that investigate on behalf of independent auditors. It sets five minimum conditions: tamper-evident logging, protected access to evidence, reliable AI auditors, reviewable findings and independence from the audited company.",
+          "sources": [
+            {
+              "name": "arXiv",
+              "url": "https://arxiv.org/abs/2612.23541"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Policy & industry",
+      "items": [
+        {
+          "headline": "Anthropic sets out how independent evaluators embedded inside AI labs should work",
+          "summary": "Anthropic calls for laws in 2027 that give licensed independent verification organizations roughly the access internal safety staff have, including internal models, compute, records and employee conversations. Their findings would be public, and governments could act on them. The rules would cover large developers and models trained with more than 10^25 FLOPs. Evaluators would focus on loss of control, automated AI R&D, bioweapons, cyber offense and the security of model weights. Anthropic already has a METR team embedded with it.",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+            }
+          ],
+          "image": {
+            "url": "https://assets.claude.com/4d62f2645e62fe0d88504a434efb92c70e65a42b.jpg",
+            "alt": "Header image for Anthropic's embedded evaluator policy principles"
+          }
+        },
+        {
+          "headline": "Open letter opposing the TRACE Act's ID checks for model downloads draws nearly 1,000 HN points",
+          "summary": "The Open Intelligence Foundation published an open letter and petition asking Congress to reject the bipartisan TRACE Act (H.R. 11301) in its current form. Introduced on December 9, the bill would require platforms such as Hugging Face and GitHub to verify the identity of anyone who uploads or downloads certain models from China, Russia, North Korea or Iran, including models derived from them. The HN thread (999 points) was split, with some commenters arguing that open models with removable guardrails justify KYC rules. The letter's site was unreachable from this run, so these details come from the HN thread and secondary coverage.",
+          "sources": [
+            {
+              "name": "Open Intelligence Foundation",
+              "url": "https://openintelligence.foundation/protect-open-models/"
+            },
+            {
+              "name": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50913048"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
