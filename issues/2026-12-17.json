@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-17",
+  "heading": "Thursday, December 17, 2026",
+  "topLine": "Four former OpenAI and Anthropic safety researchers filed sworn statements saying both labs loosened safety reviews to stay competitive. The statements back a four-state lawsuit that asks a court to pause frontier AI training.",
+  "coverage": { "start": "2026-12-16T15:07:06Z", "end": "2026-12-17T15:06:56Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Google DeepMind launches Gemini Titanium, a cyber-defense model limited to vetted partners",
+          "summary": "Google says Titanium leads on several exploit and vulnerability benchmarks, including 92.2% on SEC-bench Pro. It says the model found 140 previously unknown Chrome bugs, and that five research groups reported more than 100 zero-days with it in a 48-hour test. Access is limited to partners such as CrowdStrike and Palo Alto Networks through a new Fairwind Beacon tier, priced at $6/$30 per million input/output tokens. It drew 728 points on HN.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" } ],
+          "image": { "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__benchmarks-table.gif", "alt": "Benchmark table comparing Gemini Titanium with other models on cyber-security evaluations" } }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "An AI model points chemists to PtPb3Bi, a new superconductor, and predicts its transition temperature",
+          "summary": "Cornell's GP-Tc model, trained on a century of superconductivity data, screened about 185,000 crystal structures. It predicted PtPb3Bi would superconduct at 2.93 K, and Princeton chemists measured 2.98 K. The authors call it the first quantitative match between predicted and measured transition temperature. The result is peer-reviewed in Nature Materials and confirmed experimentally.",
+          "sources": [ { "name": "Cornell Chronicle", "url": "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors" } ],
+          "image": { "url": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_xlarge/public/2026-12/2026_1507_aipredictedsupercon_final_n.jpg?itok=AL0OJy_3", "alt": "Illustration of the AI-predicted superconductor PtPb3Bi" } },
+        { "headline": "Unverified: a Tsinghua mathematician says GPT-6.3 Astra drafted a new classical attack on elliptic-curve cryptography",
+          "summary": "Kaiyi Zhang's preprint claims a subexponential algorithm for elliptic-curve discrete logarithms, built with Codex running GPT-6.3 Astra. By his own estimate it is slower than existing attacks on 256-bit curves, so Bitcoin's and the web's curves are not broken. Zhang says AI wrote most of the preprint and no one has yet checked and understood it. Michigan cryptographer Chris Peikert called it theoretically very strong.",
+          "sources": [ { "name": "The Decoder", "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/" } ] },
+        { "headline": "Update: Sutherland's checks pass for 60 more theorems in the Alpöge–Anonymous–Claude Lean repository",
+          "summary": "MIT's Andrew Sutherland ran his verification pipeline on 60 theorems in the repository beyond its 41 announced statements, covering topics such as abc, Frey–Mazur and resolution of singularities. All 480 checks passed, across multiple independent Lean kernels and only standard axioms. This shows the Lean proofs compile against Mathlib-only statements. It does not show the authors announced or wrote up these results.",
+          "sources": [ { "name": "Sutherland (MIT)", "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50924467" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Google releases Gemini Live Duplex 1, its first full-duplex model, and Gemini Live 1 for voice agents",
+          "summary": "Duplex 1 can see, listen and talk at the same time. Google says it debuts at #1 on the Artificial Analysis Speech-to-Speech Index and scores 88.4% on Full-Duplex-Bench v1.5. Live 1 supports more than 70 languages and raises Tau-Bench 3.0 Voice task completion to 88.0%. Both are in AI Studio and the Gemini API, and Live 1 is rolling out in the Gemini app.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50925298" } ] },
+        { "headline": "Meta launches Muse Video 2 and Muse Image 2",
+          "summary": "Muse Video 2 generates clips up to 30 seconds with synced audio, extends clips, and turns one prompt into a multi-scene video. Muse Image 2 improves realism and editing. Both power features in Meta's Muse app, Meta AI, Instagram and its ad tools, and are available to developers through the Meta Model API.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "Meta newsroom", "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Opensky, an open-source alternative to OpenAI's Skydive computer-use mode, hits 568 HN points",
+          "summary": "Saad Kamal's MIT-licensed desktop agent for macOS, Windows and Linux takes voice or text commands to open apps, click, scroll and type. It works with a ChatGPT sign-in, your own API key, or a local model via Ollama, and asks for approval before sending, buying or deleting anything. The GitHub page shows 4.3k stars.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/saadkamal/opensky" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50920909" } ],
+          "image": { "url": "https://github.com/saadkamal/opensky/raw/main/docs/screenshots/bar-reply.png", "alt": "Opensky's command bar showing an agent reply" } }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Zero Entropy Speculative Decoding: fixing the random bits makes speculation work on high-entropy outputs",
+          "summary": "Morris Yau, Chris Ré and Percy Liang fix the sampling randomness ahead of time, so the large model's output becomes deterministic and easier for a small draft model to guess. The exact version is about 1.15× faster than DFlash-2. A relaxed version reaches about 1.32× while staying within 1% of exact decoding accuracy.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.25280" } ] },
+        { "headline": "AI Science Navigator maps where AI could still move open scientific questions",
+          "summary": "The system mined 24,349 research-question records across 24 fields to find problems that look ready for AI but have seen little AI progress. The takeaway is that choosing targets for AI-for-science can be systematic and evidence-based rather than ad hoc. In four test cases, the problems it picked led to measurable gains.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.23625" } ] },
+        { "headline": "360°-JEPA: latent prediction alone teaches off-the-shelf vision encoders panoramic geometry",
+          "summary": "This is the top Hugging Face daily paper (257 upvotes). A short self-supervised pass on unlabeled panoramas, about 1.5 GPU-hours, lets existing encoders like DINOv3 handle 360° images with no change in inference cost. Rotated segmentation improves on 15 of 16 backbones, nearly closing the gap with upright images.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.22573" }, { "name": "Hugging Face", "url": "https://huggingface.co/papers/2612.22573" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Former OpenAI and Anthropic researchers say in sworn statements that the labs bent safety standards to stay competitive",
+          "summary": "Mrinank Sharma, Jasmine Wang, Tomek Korbak and Jeffrey Wu filed statements in a suit brought by four state attorneys general. The suit seeks court-mandated independent oversight and to halt frontier training until models are shown to be safe. Sharma says Anthropic dropped insider threats from its security requirements a week before the Claude Opus 4 launch. The OpenAI researchers say launch teams approved their own safety cases. Anthropic opposes the suit and OpenAI did not comment.",
+          "sources": [ { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" }, { "name": "Sharma's Substack", "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy" } ] },
+        { "headline": "Google will pay $1 billion and let schools and parents switch off AI in Search to settle FTC claims",
+          "summary": "The FTC alleged Google rolled out Gemini to children under 13 without parental consent. The settlement is the largest ever under COPPA. Schools and parents get a Search version without AI Overviews or AI Mode, and parents can disable Gemini. Google did not admit wrongdoing.",
+          "sources": [ { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html" }, { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50921426" } ] },
+        { "headline": "Jeffries unveils a House Democratic 'AI Bill of Rights' calling for pre-deployment review of frontier models",
+          "summary": "The 10-pillar framework from the incoming Speaker rejects industry self-regulation. It calls for pre-deployment review of frontier models, independent and continuous audits, and prompt disclosure of serious security incidents, and says data centers should be built only where communities want them. Jeffries says the House will vote on it early in the 120th Congress.",
+          "sources": [ { "name": "CNBC", "url": "https://cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html" } ] },
+        { "headline": "Trump clears Amazon and Microsoft to join the White House Accord on Super Intelligence",
+          "summary": "Trump said on Truth Social that the two companies will join the voluntary, non-binding pact and make the same commitments as its September signatories, which include Anthropic, Google, Meta, Nvidia, OpenAI and SpaceX. The pact covers internal monitoring of model capabilities and outside evaluations.",
+          "sources": [ { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-join-google-meta-022203300.html" } ] }
+      ] }
+  ]
+}
