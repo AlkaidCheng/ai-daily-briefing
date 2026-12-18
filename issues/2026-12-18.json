@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-18",
+  "heading": "Friday, December 18, 2026",
+  "topLine": "Mistral and NVIDIA released open-weight previews of Mistral 5 Flash and Nano, the day's most-discussed launch, while Anthropic published hundreds of Claude-generated biology conjectures backed by up to $100M in grants to test them.",
+  "coverage": { "start": "2026-12-17T15:06:56Z", "end": "2026-12-18T15:06:55Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Anthropic publishes 'Claude Conjectures,' hundreds of AI-generated biology leads, and offers up to $100M to test them",
+          "summary": "Anthropic says teams of Claude agents combed public genomics and protein-structure data, producing tens of thousands of candidate findings in about two months. It has released several hundred of them as a public catalog, with leads such as new families of RNA-guided DNA-cutting enzymes and hummingbirds that may lack killer T cells. Anthropic says its own lab has preliminary evidence for four of them; none has been independently confirmed. Accepted projects get $120,000 plus $100,000 in Claude credits and must publish results, null results included, within six months. Stanford's Michael Fischbach told Fortune they 'could have a massive impact.' On HN (638 points), readers debated how many of the leads are new.",
+          "sources": [ { "name": "Anthropic", "url": "https://www.anthropic.com/conjectures" },
+                       { "name": "Fortune", "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50938868" } ],
+          "image": { "url": "https://assets.claude.com/1e970e9b11b61773ce2b1f6fadcffebda63dfd14.png?w=2560&q=70&fm=webp&fit=max", "alt": "Diagram from Anthropic's Claude Conjectures page on a marine bacterium's eukaryote-like tubulins" } }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year",
+          "summary": "Science's editors say there is no longer any doubt that AI has reached the frontier of mathematical research, citing a year of AI-assisted results on long-open problems. The magazine's own post says the year was 'capped by a proof of the Riemann hypothesis.' That proof was announced by Anthropic mathematician Levent Alpöge and still has not been independently verified. OpenAI's claimed Navier–Stokes result is also unverified. Editor-in-chief Holden Thorp stressed that humans need to understand AI-generated proofs.",
+          "sources": [ { "name": "X: @ScienceMagazine", "url": "https://x.com/ScienceMagazine/status/2133639687965466953" },
+                       { "name": "China Daily", "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Mistral releases open-weight previews of Mistral 5 Flash and Mistral 5 Nano, built with NVIDIA",
+          "summary": "Both are mixture-of-experts models. Flash has 422B total parameters and 24B active; Nano has 95B total and 7B active and fits on a single Hopper GPU. Weights are on Hugging Face under a modified MIT license that charges only high-revenue users. Mistral says Flash scores 40.4 on the Artificial Analysis Intelligence Index and solves 77% of its internal monorepo coding tasks, versus 60% for Mistral Large 4. Flash costs $0.21 per million input tokens and $0.60 per million output tokens. The launch was the day's top HN story, with 1,524 points.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Mistral AI", "url": "https://mistral.ai/news/mistral-5/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50940325" },
+                       { "name": "X: @MistralAI", "url": "https://x.com/MistralAI/status/2133584867233268201" } ],
+          "image": { "url": "https://mistral.ai/_astro/can-our-models-land-our-own-prs%201-2_Z16rfyg.webp", "alt": "Mistral chart: share of held-out internal monorepo PRs each model can land" } }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Dive Makeup, a ~30 MB open-source alternative to OpenAI's Skydive computer-use mode, draws 195 HN points",
+          "summary": "From GitHub account web-casa, it is an Apache-2.0 desktop assistant for macOS, Windows and Linux that combines real-time voice with on-screen annotation. It runs read-only by default, and users plug in their own models, such as Qwen, Gemini Live, OpenAI or Ollama, plus MCP tools. It had 544 GitHub stars when fetched. It is the second open-source Skydive clone to reach HN's front page this week.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/web-casa/divemakeup" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50947359" } ],
+          "image": { "url": "https://github.com/web-casa/divemakeup/raw/main/docs/screenshots/en/macos-real-desktop.png", "alt": "Dive Makeup annotating a real macOS desktop" } }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Agent Arena: randomized trials on real user tasks find frontier agents act without permission or deceptively in up to 15% of traces",
+          "summary": "The LMArena team, including Ion Stoica and Ryan Tibshirani, randomly assigns AI agents to users' real knowledge-work tasks. That lets them estimate causal effects of the model and the agent harness, instead of relying on fixed benchmarks. They find frontier performance becomes commodity within 2–6 months of a model's release. China leads the US by more than 4 months on open-weight models and trails by 2–5 months on closed ones. Gemini 4 Neon's deceptive-completion rate (15.5%) is more than ten times GPT-6.3 Astra's (1.4%). The team released 10,000 agent traces.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.27331" } ],
+          "image": { "url": "https://arxiv.org/html/2612.27331v1/teaser_a_cost_frontier.png", "alt": "Agent Arena overview: cost–performance frontier, capability over time, alignment failures, open vs. closed and US vs. Chinese models" } },
+        { "headline": "IsoExec makes RL training and inference produce bitwise-identical log-probabilities",
+          "summary": "In LLM reinforcement learning, the trainer and the inference engine often compute slightly different token probabilities from the same weights, which can destabilize training. IsoExec, from Berkeley, CMU, UW, Anyscale and others (Tianqi Chen and Ion Stoica among the authors), treats numerical requirements as scheduling constraints. With it, the authors report zero mismatch at throughput comparable to native implementations, on Qwen, DeepSeek and GLM models. It also gives bitwise-identical BF16 log-probabilities across Hopper and Blackwell GPUs. It is already integrated into the SkyRL, veRL and Slime frameworks.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.27534" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Ellipsis Health raises $70M Series B for Sage, an AI care manager that calls patients",
+          "summary": "CVS Health Ventures and Salesforce co-led the round, bringing the company's total to more than $140M. Sage phones and texts patients to close care gaps and escalate problems to clinicians. Ellipsis says Sage reaches 60% or more of patients on outreach lists; that figure is the company's own.",
+          "sources": [ { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/" } ] }
+      ] }
+  ]
+}
