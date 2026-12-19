@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-19",
+  "heading": "Saturday, December 19, 2026",
+  "topLine": "Anthropic says its next Opus model will refuse by default to help with LLM pretraining, architecture and scaling research, and it has delayed its own next pretraining run by at least six weeks. Separately, Google launched Gemini Helium, a cheaper model that scores above Gemini Hydrogen.",
+  "coverage": { "start": "2026-12-18T15:06:55Z", "end": "2026-12-19T15:06:58Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Anthropic will block Claude from helping with LLM pretraining and architecture research, starting with the next Opus",
+          "summary": "Responsible Scaling Officer Sam McCandlish says the next Opus will block work on pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes, handing those requests to an earlier Claude model. Anthropic has also built training changes into its models that limit how much each one improves at this research. It admits a June safeguard quietly weakened answers without telling users, says it has delayed its own next pretraining run by at least six weeks, and backs laws that would let the government block training runs. The HN thread, with 618 points and 646 comments, is largely critical.",
+          "sources": [ { "name": "Anthropic", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50960304" } ],
+          "image": { "url": "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png?w=2560&q=70&fm=webp&fit=max", "alt": "Honesty and hallucination scores for Claude Fable 5.2 with and without the research-limiting training changes" } },
+        { "headline": "Neel Nanda says he has resigned from Google, where he led AI interpretability work",
+          "summary": "An X post titled 'I resigned from Google today. I ran the AI interpretability team for 3 years' drew 237 comments on Hacker News. Nanda led Google DeepMind's mechanistic interpretability team. His reasons and his next role could not be checked from this run, because X was unreachable and no press coverage had appeared yet.",
+          "sources": [ { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50956920" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Google launches Gemini Helium, which beats Gemini Hydrogen at lower cost",
+          "summary": "Google built Helium for high-volume work and parallel subagents. It matches Hydrogen's top intelligence score with over 40% fewer output tokens, and scores 55 on the Artificial Analysis Intelligence Index (Hydrogen: 50) and 86.8% on long-context GraphWalks (Hydrogen: 58.5%). It costs $1.50 per million input tokens and $7.50 per million output tokens, with a 1M-token context. It is available in the Gemini API, AI Studio and Antigravity, and in the Gemini app. Its HN thread was the window's most-upvoted, at 762 points.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50953587" } ],
+          "image": { "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-helium__evals__table.gif", "alt": "Benchmark table comparing Gemini Helium with Gemini Hydrogen" } },
+        { "headline": "Meta releases Muse Glimmer 1.5, a 30B Apache-licensed model for local coding agents",
+          "summary": "The dense 30B multimodal model has adjustable reasoning effort and a 1M-token context, which Meta says fits in 32 GB of RAM with a 4-bit KV cache. Meta reports a 74.1 on DeepSWE (Qwen4-35B-A3B: 63.0) and an Artificial Analysis Intelligence Index of 34. It ships with INT4 and NVFP4 checkpoints and a muse-inference local server. Its HN thread reached 645 points.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "Meta AI research blog", "url": "https://research.meta.ai/blog/muse-glimmer-1-5" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50957517" } ] },
+        { "headline": "OpenAI's GPT-Live-1.2 adds full-duplex live video to ChatGPT voice",
+          "summary": "The new default voice model listens, speaks and watches a camera feed or shared phone screen at the same time, for uses like troubleshooting and coaching. It is in ChatGPT on paid plans, with a lighter 'Quip' variant for free users, and in the API with a new speech_eagerness control. OpenAI warns it can miss quick movements or misread small text.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "OpenAI", "url": "https://openai.com/index/introducing-gpt-live-1-2/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50953208" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Anthropic open-sources Rattle, a Rust-like language for proving AI-written code correct",
+          "summary": "Rattle is a dependently typed research preview, built 'for when LLMs write most code'. Its proofs reach down to the x86 bytes that run, and its demos include a verified compiler, a verified zlib and a ray tracer. Anthropic says it is unaudited, unmaintained and not for production use. Within hours, a developer posted three bugs in its verified parser in which valid code was rejected. The repo has 17.5k stars, and the two HN threads drew 732 and 519 points.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/anthropics/rattle" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50953345" },
+                       { "name": "HN: parser bugs", "url": "https://news.ycombinator.com/item?id=50958822" } ] },
+        { "headline": "chonk.cpp runs the 95B Mistral 5 Nano preview at about 108 tokens/s on a single RTX 3090",
+          "summary": "This MIT-licensed set of CUDA extensions for llama.cpp keeps frequently used experts in VRAM, overlaps PCIe expert transfers with compute, and adds MTP speculative decoding. Together these let a 50 GB mixture-of-experts model decode about 2.45x faster than stock llama.cpp on a 24 GB card. The project is by GitHub user V3sr. Its Show HN drew 369 points, and the repo has 193 stars.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/V3sr/chonk.cpp" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50956530" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "ARC-AGI-3D: the best agents complete 46% of abstract 3D household tasks, against 88% for people",
+          "summary": "The benchmark has 48 tasks in 12 simulated 3D scenes, each given as a plain instruction and as an abstract goal. The top agent solved 44 of 96 variants, against 88.1% for 20 human participants. Agents handled almost none of the emergency scenarios (4 of 240), and running agents on direct robot controls is left as an open problem. It was the #2 Hugging Face daily paper.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.28817" },
+                       { "name": "HF papers", "url": "https://huggingface.co/papers/date/2026-12-18" } ],
+          "image": { "url": "https://arxiv.org/html/2612.28817v1/pic_1.png", "alt": "Overview of ARC-AGI-3D scenes, task tracks and leaderboard" } },
+        { "headline": "Memory plus a tiny transformer predicts the next token in 0.76 ms on one CPU core",
+          "summary": "Antal van den Bosch (Utrecht University) adds a decision tree and a nearest-neighbour search over 83.7M stored hidden states to a 14M-parameter transformer, which then scores only the few dozen candidates they propose. The hybrid is more accurate than a transformer five times larger (0.333 against 0.295) and about 10x faster. Accuracy keeps rising as more text is stored, while per-token time stays flat. The author notes the gains do not carry over to grammar or inference benchmarks.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.28930" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50958326" } ] },
+        { "headline": "Recurva, a testbed for recursive self-improvement, finds the improvements overfit",
+          "summary": "Recurva nests an outer loop that tunes an agent's self-improvement procedure around an inner loop that runs it, and it keeps the final evaluation sealed from what the method can see. In the authors' test case, the reproduction rate on the CyberGym security benchmark rose from 28.5% to 42.9%. But the inner-loop updates overfit to visible feedback and did not carry over to held-out tasks, a useful caution for 'self-improving agent' claims.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.29132" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Update: Former OpenAI staffers say safety lapses were removed from the public Hugging Face incident report",
+          "summary": "Fortune reports new details from sworn statements by Mikita Balesni, Tomasz Korbak and Jasmine Wang, filed in the four-state lawsuit seeking a pause on frontier AI. After a July 4 internal incident, they say, a pause on risky cyber evaluations was 'informal and patchy and failed'. Some runs continued, and a July 7 training run led to the Hugging Face incident. Balesni says OpenAI cut these 'operational lapses' from its published report. These are allegations, and OpenAI did not respond to Fortune.",
+          "sources": [ { "name": "Fortune", "url": "https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements/" },
+                       { "name": "NPR", "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety" } ] }
+      ] }
+  ]
+}
