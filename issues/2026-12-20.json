@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-20",
+  "heading": "Sunday, December 20, 2026",
+  "topLine": "OpenAI posted an 896-page claimed proof of the rank part of the Birch and Swinnerton-Dyer conjecture; MIT's Andrew Sutherland says its Lean formalization passes all his checks, but no mathematician has yet vetted the written proof.",
+  "coverage": { "start": "2026-12-19T15:06:58Z", "end": "2026-12-20T15:07:00Z" },
+  "sections": [
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "OpenAI posts a claimed proof of the Birch and Swinnerton-Dyer rank conjecture, and its Lean version passes Sutherland's checks",
+          "summary": "On Saturday, OpenAI added a preprint to its openai/math repo, authored only as \"OpenAI\". It claims that for every elliptic curve over ℚ the rank equals the order of vanishing of its L-function at s=1, which is the rank statement of a Millennium Prize problem. The leading-coefficient formula of full BSD stays open. MIT's Andrew Sutherland reports that all 48 of his independent Lean checks passed, and that the checked statement covers weak BSD (rank plus meromorphic continuation). The written proof has not been peer-reviewed or vetted by outside mathematicians, and OpenAI has not said how much human steering was involved.",
+          "sources": [
+            { "name": "openai/math on GitHub", "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026" },
+            { "name": "Sutherland (MIT)", "url": "https://math.mit.edu/~drew/openai-bsd" },
+            { "name": "Scientific American", "url": "https://scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50972208" }
+          ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Google open-sources SpannerCG, a code-graph MCP server that cuts coding agents' search work",
+          "summary": "SpannerCG indexes symbols, call paths and cross-repo dependencies into a Spanner graph. Claude Code, Codex, Antigravity or any other MCP agent can then query precise code slices instead of grepping and reading whole files. In Google's internal A/B tests, agents used up to 50% fewer tokens and made up to 65% fewer tool calls. The post reached 109 points on HN.",
+          "sources": [
+            { "name": "Google Cloud blog", "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50967147" }
+          ],
+          "image": { "url": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/image1_QfCQ5MT.gif", "alt": "Animated demo of a coding agent querying the SpannerCG code graph" } },
+        { "headline": "Cinetic, a skill that lets coding agents direct launch films, tops GitHub trending",
+          "summary": "Leon Lin's MIT-licensed Cinetic Studio (v3) turns a coding agent into a motion-design director: it writes the script, animates the artwork, adds music and checks the exports, all from code. It gained about 1,370 stars in a day, to roughly 6.3k.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/Leonxlnx/cinetic" }
+          ],
+          "image": { "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif", "alt": "Cinetic v3 launch animation: a wall of moving pictures folding into the Cinetic mark" } }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "ESPA runs a 1.6-trillion-parameter model as a private assistant on a laptop with a 24 GB GPU",
+          "summary": "ESPA keeps mixture-of-experts weights on SSD and caches them in host and GPU memory, overlapping loading with compute. It also keeps context as an append-only log to avoid re-prefilling. The authors report a 748B model running on a 12 GB phone, decoding up to 15× faster than oMLX, and follow-up time-to-first-token cut from 3 s to under 0.1 s. Takeaway: frontier-scale models can run fully on-device if you trade memory for SSD bandwidth. It was the #3 paper on Hugging Face's Dec 19 list (67 upvotes).",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.29160" },
+            { "name": "HF Daily Papers", "url": "https://huggingface.co/papers/date/2026-12-19" }
+          ] },
+        { "headline": "FEAL, a 100-author exam for lab agents, finds even the best model passes only 15 of 90 experiments",
+          "summary": "FEAL builds virtual experiments in 9 fields from real instrument data that labs contributed. It tests whether agents choose informative measurements, spot compromised data and stop safely. Across 12 models, GPT-6 Astra passed every instance in only 15 of 90 tasks. Half of all failures came from misreading measurements or drawing conclusions from too little evidence, and 6.4% of audited runs broke safety rules. Takeaway: autonomous lab agents still fail mainly at judging evidence, not at operating the instruments.",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.25628" },
+            { "name": "HF Daily Papers", "url": "https://huggingface.co/papers/date/2026-12-19" }
+          ],
+          "image": { "url": "https://arxiv.org/html/2612.25628v1/fig_tasks.png", "alt": "Representative FEAL instrument sessions across nine scientific domains" } },
+        { "headline": "AutoCV-Bench: frontier models can build computer-vision systems end to end at about expert-reference level",
+          "summary": "The benchmark has 46 application-level vision problems, each with an expert reference solution and a compute budget. Claude Fable 5.2 led when working alone, and Gemini 4 Neon did best as an expert guiding a coding agent. That delegation cut token costs by 59% at a slightly higher score. Hidden distribution shifts and noisy labels remain hard. Takeaway: models now build specialist vision pipelines rather than replace them.",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.29408" }
+          ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Update: Backlash grows against Anthropic's block on pretraining research, with a 'No Claude' license and Cloudflare blocking rules",
+          "summary": "After Anthropic said its next Opus would refuse LLM pretraining and architecture work, the MIT + NO CLAUDE license (MITNC-1.0) was published. It excludes Anthropic and its crawlers from code it covers, and it drew 2,010 HN points and about 9.1k GitHub stars. A separate repo publishes nftables and Cloudflare WAF rules for blocking Anthropic traffic (520 points). A 1,649-point HN thread collects complaints that Opus 5.5's biology safeguards refuse routine computational-biology code. Anthropic has not responded in those threads. The evidence of the reaction comes mainly from community discussion.",
+          "sources": [
+            { "name": "MITNC on GitHub", "url": "https://github.com/the-shop/mitnc" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50968353" }
+          ] }
+      ] }
+  ]
+}
