@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-22",
+  "heading": "Tuesday, December 22, 2026",
+  "topLine": "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6, which top its reported coding benchmarks at unchanged prices, but new research classifiers are rerouting math, cryptography and pretraining work and dominate the reaction.",
+  "coverage": { "start": "2026-12-21T15:07:07Z", "end": "2026-12-22T15:07:08Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+          "summary": "Anthropic reports that Opus 5.6 scores 73.0% on Terminal-Bench 4.1 and 57.6% on FrontierCode 2.0, ahead of the GPT-6.3 Astra and Gemini 4 Neon numbers it lists. Sonnet 5.6 becomes the default model on the free plan. Prices stay at $4/$20 per million tokens for Opus and $2/$10 for Sonnet, thinking is always on, and paid plans get 2x usage limits through January 3.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "Anthropic", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
+                       { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/" },
+                       { "name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/" } ],
+          "image": { "url": "https://assets.claude.com/d85fd08fd580021ba479d142046de99122b8f816.png?w=2560&q=70&fm=webp&fit=max", "alt": "Anthropic diagram of the Opus 5.6 safeguards that reroute flagged requests to older models" } },
+        { "headline": "Update: Opus 5.6 classifiers reroute math, cryptography and security work, and users push back",
+          "summary": "Under the launch's safeguards, many queries on number theory, cryptography, complexity theory and quantum algorithms go to Opus 5.5 or Sonnet 5.5, and LLM pretraining work goes to Opus 5.5. Anthropic says it 'would rather start too strict' and will narrow the classifiers. On Hacker News, posts about refusals drew heavy discussion: mathematician Daniel Litt reported blocks on number theory and algebraic geometry research (655 points), a user said Claude would not finish an XSS audit of their own site without 'Defense Access' (1,207 points), and several threads discussed cancelling subscriptions. The evidence is anecdotal community reports, not measured data.",
+          "sources": [ { "name": "HN thread (Litt)", "url": "https://news.ycombinator.com/item?id=50999499" },
+                       { "name": "X: @littmath", "url": "https://twitter.com/littmath/status/2135122318204526837" },
+                       { "name": "HN thread (XSS audit)", "url": "https://news.ycombinator.com/item?id=51002442" } ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Moonshot launches Kimi K3.2 Flash, a cheaper 1M-context model tuned for Chinese chips",
+          "summary": "Moonshot's first Flash-series model handles images and video natively, has a 1-million-token context window, and is optimized for inference on Huawei Ascend 950DT and Alibaba T-Head Zhenwu 890 chips. It is rolling out in Kimi's apps now, with API access and open weights promised 'in the coming weeks.' Moonshot says K3.1 Pro stays stronger on hard tasks and that a gap to other frontier models remains.",
+          "tags": ["model-release"],
+          "sources": [ { "name": "TechNode", "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51000756" } ],
+          "image": { "url": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261211-201038.png?fit=1920%2C1080&ssl=1", "alt": "Kimi K3.2 Flash announcement image" } }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "About 4,000 malicious agent skills on skills.sh delivered a Windows infostealer, JFrog reports",
+          "summary": "JFrog researchers found a campaign that gamed the skills.sh leaderboards with anonymous install counts. Each skill told the user's coding agent to run a script on install. A Vercel engineer said on HN that surge.sh-hosted sources were delisted, that GitHub is removing the repositories, and that anyone who installed one on Windows or WSL should treat the machine as compromised. The story reached 324 HN points.",
+          "sources": [ { "name": "JFrog Research", "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50992330" } ] },
+        { "headline": "Common Traces asks developers to donate their coding-agent logs as an open dataset",
+          "summary": "commontraces.org gives developers a command-line tool that redacts secrets and personal data on the user's device, then uploads agent session traces to a public dataset that its creator plans to sync monthly to Hugging Face. It is pitched as fuel for open-source LLM research. The launch drew 860 HN points, and a companion post, 'Don't cancel your subscriptions, open-source your traces,' drew 804. Commenters counted only a few dozen traces so far.",
+          "sources": [ { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50996047" },
+                       { "name": "Jonat.li", "url": "https://www.jonat.li/writing/share-your-traces" } ] },
+        { "headline": "Google's GNM 3D human-model ecosystem trends on GitHub after a body-model preview",
+          "summary": "GNM is Google's Apache-licensed set of parametric 3D human models and perception tools. It includes GNM Head, a model that fits 3D head meshes from images and monocular video, released December 17, and a GNM Body preview added December 21. It gained about 2,300 stars in a day and drew 157 points on HN.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/google/GNM" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50997015" } ] },
+        { "headline": "reverse-api-engineer lets coding agents turn websites into typed API clients",
+          "summary": "kalil0321's tool records a site's network traffic while you or an agent browse, then has a model write a typed client for the endpoints the site actually uses. It works with Claude Code, Codex, Cursor and OpenCode. It is trending on GitHub with about 7.2k stars, 457 of them added today.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/kalil0321/reverse-api-engineer" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Self-managing agent teams, given equal authority to hire and fire, build an SMT solver in three hours",
+          "summary": "In SMAT, every agent can add, pause or remove teammates and edit the team's shared context, with no fixed orchestrator. The authors, from Microsoft Research Asia, HUST and Fudan, report that it beats orchestrator-led and fixed-size teams on ProgramBench, SWE-sweep and Terminal-Bench 4.1 at no extra cost. As a stress test, a team that peaked at 147 agents wrote an SMT solver for about $4,600 that beat each SMT-COMP 2026 track winner in the authors' own local evaluation, not an official competition. It was the top paper on Hugging Face Daily Papers.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.34628" },
+                       { "name": "HF Papers", "url": "https://huggingface.co/papers/date/2026-12-22" } ] },
+        { "headline": "AI-assisted peer review can make better reports but busier area chairs",
+          "summary": "Using a Bayesian model of how much extra checking an area chair must do to reach a reliable verdict, Yin and Xin show that AI assistance can make individual reviews and the panel more accurate while still raising the chair's workload. Keeping a small amount of independent human reviewer judgment removes the increase. Experiments on expert-annotated reviews from PeerReview Bench are consistent with the theory.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.31382" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "House passes AI chip export package, including the MATCH Act, 331–0",
+          "summary": "On Monday the House approved the Export Controls Modernization Act package, already passed by the Senate. It tightens controls on advanced AI chips and chipmaking equipment. Its MATCH Act would pressure allies to adopt matching equipment rules, limiting ASML's sales and servicing in China. The package now goes to President Trump. ASML warned it could speed up Chinese alternatives, and its shares fell about 3%.",
+          "sources": [ { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html" },
+                       { "name": "ASML", "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act" } ] },
+        { "headline": "NVIDIA and SpaceXSI join the Frontier Model Forum",
+          "summary": "The industry safety body, whose members include Amazon, Anthropic, Google, Meta, Microsoft and OpenAI, adds the chipmaker and Elon Musk's AI unit, bringing membership to eight. Coverage frames the move as extending shared safety and threat-information work from models to the infrastructure beneath them.",
+          "sources": [ { "name": "Frontier Model Forum", "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=50995231" } ] }
+      ] }
+  ]
+}
