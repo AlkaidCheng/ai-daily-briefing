@@ -85,7 +85,7 @@
         },
         {
           "headline": "Inferrax: a Rust and Metal LLM engine that runs a 95B MoE in 23 GiB on a Mac",
-          "summary": "This Show HN project by independent developer Erfan Zare serves MLX checkpoints through OpenAI- and Anthropic-compatible endpoints, so Claude Code can point at it. It keeps only the needed experts in memory. Its README reports about 2.2× MLX's decode speed on Qwen4-35B-A3B, measured on one M5 Max and not independently verified. It is very new, with about 50 stars.",
+          "summary": "This Show HN project by GitHub user erfanzar serves MLX checkpoints through OpenAI- and Anthropic-compatible endpoints, so Claude Code can point at it. It keeps only the needed experts in memory. Its README reports about 2.2× MLX's decode speed on Qwen4-35B-A3B, measured on one M5 Max and not independently verified. It is very new, with about 50 stars.",
           "sources": [
             {
               "name": "GitHub",
