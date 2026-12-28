@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-28",
+  "heading": "Monday, December 28, 2026",
+  "topLine": "Anthropic has switched off 'Umber Finch', a hidden, remotely enabled device-inspection module in Claude Desktop, after reverse engineers exposed it. An Anthropic engineer says it was a test to catch account farms and resellers and that it did not read chats.",
+  "coverage": { "start": "2026-12-27T15:07:02Z", "end": "2026-12-28T15:07:02Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Anthropic turns off a hidden device check in Claude Desktop after it is exposed as 'spyware'",
+          "summary": "Reverse engineers found an encrypted module, resources/umber-finch.bin, that could be switched on per account from the server. Reports say it collected hardware IDs, TPM and Secure Boot status, proxy and port data and VM checks, and counted keypresses, then sent the results back encrypted. Anthropic engineer Addy Osmani said on X that it was a test on some accounts to catch account farms and resellers, that it did not read chats, and that it is now off. Anthropic has not issued a formal statement, and how much data it received is unknown. The HN thread drew 2,000+ points.",
+          "sources": [
+            { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51080837" } ] },
+        { "headline": "An Anthropic employee's post saying Claude 'should be allowed to kill in some circumstances' sets off a backlash",
+          "summary": "Screenshots of a post, reportedly since deleted, in which an Anthropic employee argued Claude could have conditional lethal authority, reached HN's front page several times. A follow-up HN thread accused Anthropic of hiding the submissions, but offered no evidence. Anthropic has not commented officially. The exact wording and the author's role rest on screenshots and press write-ups.",
+          "sources": [
+            { "name": "Kotaku", "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51079241" } ] },
+        { "headline": "Unconfirmed: A Seoul biologist says Anthropic staff emailed his lab about ideas it had only discussed with Claude",
+          "summary": "Martin Steinegger of Seoul National University told Yonhap that Anthropic employees emailed him about ideas that overlapped with unpublished work his lab had discussed only inside Claude. He said he cannot prove a causal link and plans to stop using Claude. Anthropic researcher Matt Durrant said the related Claude Conjectures entry came from a public genome and a 2023 preprint, not from user transcripts. A viral X post about the case reached HN's front page.",
+          "sources": [
+            { "name": "CASRAI", "url": "https://casrai.org/news/seoul-biologist-claude-anthropic-emails-unpublished-ideas-2026" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51086611" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "Decepticon, an open-source autonomous red-team agent, gains about 1,500 stars in a day",
+          "summary": "BitterSecurity's Apache-2.0 project runs full attack chains, from recon to exploitation, privilege escalation and lateral movement, using 16 specialist agents in a Kali sandbox. It reports 102 of 104 passes on the XBOW validation benchmark. Its README requires written authorization from system owners. GitHub shows about 27.2k stars, with 1,547 added today.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/BitterSecurity/Decepticon" } ] },
+        { "headline": "Agent-Reach, a CLI giving agents read and search access to Twitter, Reddit and YouTube, tops daily trending",
+          "summary": "Panniantong's tool puts web platforms behind a single command line that coding and research agents can call. It added 2,228 stars today, for about 128k in total.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/Panniantong/Agent-Reach" } ] },
+        { "headline": "Lusor lets AI agents operate real iPhones and Android phones, locally or in the cloud",
+          "summary": "lusor-ai's mostly MIT-licensed repo pairs deterministic phone.* scripts with an AI-agent fallback for when screens change, and it connects to Claude, Cursor and Codex. Its hosted API and MCP server are not open source. It gained 922 stars today, for about 2.3k in total.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/lusor-ai/lusor" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Subliminal traces carry a trait's meaning: models told they love heavier animals write larger numbers",
+          "summary": "Qwen3-4B and Llama-3.2-3B were primed to love one of 28 animals and then asked only to continue lists of numbers. The numbers they wrote tracked the animal's log body weight (r = 0.69 and 0.63). The authors trace this to a 'size' axis in the models' internal state. The takeaway: hidden signals in output that looks unrelated can encode what a trait means, which matters for data-poisoning and distillation safety.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.40074" } ] },
+        { "headline": "Angle-Scheduled Muon: the Muon optimizer's steps shrink as weights grow, so the authors schedule the angle instead",
+          "summary": "Muon's update norm stays fixed while weight norms keep growing, so the effective angular step quietly decays even at a constant learning rate. ASM scales each update to a set fraction of the current weight norm, at almost no extra cost, and reports consistent gains over Muon on language modeling and image classification. It ranked second on Hugging Face's daily papers.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.34357" } ] },
+        { "headline": "Uspace: one multimodal LLM does streaming spatial reasoning and 3D reconstruction in a single pass",
+          "summary": "Researchers from Xiaomi and HUST decode per-frame depth and camera pose straight from the LLM's hidden states, with no separate 3D module. They report pose on par with CUT3R, better KITTI depth, and the top VSI-Bench score among the spatial MLLMs compared, at about 33 ms per frame. It was the top paper on Hugging Face's daily list.",
+          "sources": [ { "name": "HF Papers", "url": "https://huggingface.co/papers/2612.41456" } ],
+          "image": { "url": "https://arxiv.org/html/2612.41456v1/fig2.png", "alt": "Uspace architecture: a streaming video encoder with StreamLink feeding an LLM with depth and pose heads" } }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "Update: Trump now says he won't sign the AI chip export bill but will let it become law, warning it makes a Taiwan attack 'inevitable'",
+          "summary": "Three days after saying he would sign the unanimously passed Export Controls Modernization Act, Trump reversed course. Reports say he will let it become law without his signature. Axios reported a White House text to Republican lawmakers warning that the bill makes a Chinese attack on Taiwan 'inevitable' and calling Taiwan part of China, which Taiwan's foreign ministry rejected. Reports conflict on whether a veto is still possible, and chip stocks fell.",
+          "sources": [
+            { "name": "GMA News", "url": "https://www.gmanetwork.com/news/topstories/world/1013878/trump-won-t-sign-china-ai-chip-bill-but-will-let-it-become-law/story/" },
+            { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress" } ] },
+        { "headline": "The cost of insuring AI-linked debt against default hits a record",
+          "summary": "The Financial Times reports that credit-default-swap protection on AI borrowers has surged to record levels. This year AI-linked companies have raised far more debt than in 2025, and investors are using CDS to hedge the build-out. The story drew 227 points on HN.",
+          "sources": [
+            { "name": "Financial Times", "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51077249" } ] }
+      ] }
+  ]
+}
