@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-29",
+  "heading": "Tuesday, December 29, 2026",
+  "topLine": "Google says an attacker used an employee credential to break into a Gemini testing environment on December 24–25 and copied code for its Gemini 4 Hydrogen and Carbon models. Google says no customer, user or training data was taken and no unreleased models were reached.",
+  "coverage": { "start": "2026-12-28T15:07:02Z", "end": "2026-12-29T15:07:06Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "Google says an attacker copied code for Gemini 4 Hydrogen and Carbon from a testing environment",
+          "summary": "In a post by security VP Heather Adkins and Google Cloud CISO Chris Betz, Google says an intruder used a vulnerability involving an employee credential to get into a standalone cloud testing environment on December 24–25 and copied code for two released models before being locked out. Google reports no tampering, no insider involvement and no access to customer, user or training data or to unreleased models. It is working with law enforcement and calls for the industry to share threat intelligence against attempts to distill or steal models.",
+          "sources": [
+            { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51104011" }
+          ] },
+        { "headline": "Update: Anthropic's official notice says the Claude Desktop device check reached under 10% of consumer accounts, and it is deleting the data",
+          "summary": "Anthropic's support notice says the 'Umber Finch' fraud-prevention test ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra desktop accounts, with a similar test in the iOS and Android apps. It collected hashed device IDs, hardware and security settings, VPN/proxy use, region settings and whether the device was remotely accessed or managed. Anthropic says it read no chats or files, is deleting what it collected and removing the code, and admits the code was 'broader than the test needed'. The backlash topped Hacker News, where a 'Time to DeClaude' post drew more than 1,900 points.",
+          "sources": [
+            { "name": "Claude Help Center", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51097445" }
+          ] }
+      ] },
+    { "name": "AI solves open problems",
+      "items": [
+        { "headline": "Unconfirmed: An anonymous Lean library claims Langlands reciprocity for GL(n) and the grand Riemann hypothesis, and MIT's checks have rejected nothing so far",
+          "summary": "An anonymous GitHub account, 'constantterm', posted about 129,500 Lean files (18 million lines) claiming Langlands reciprocity for GL(n) over number fields, the generalized Ramanujan and Selberg conjectures and the grand Riemann hypothesis. MIT's Andrew Sutherland is running independent kernel checks with Claude Code. As of December 29, 06:34 UTC, 4 of 8 checks had passed, 2 were still running, 2 gave no verdict because the export is too large, and nothing had been rejected. His page warns that the checks show the proofs are valid against the challenge file, not that the statements mean what their names suggest. The authors and any AI involvement are unknown. HN commenters guess it came from an AI-assisted group, but that is speculation.",
+          "sources": [
+            { "name": "MIT verification page", "url": "https://math.mit.edu/~drew/gln/" },
+            { "name": "GitHub", "url": "https://github.com/constantterm/gln" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51102377" }
+          ] }
+      ] },
+    { "name": "Models & open-source",
+      "items": [
+        { "headline": "Meta open-sources Stem Fission, a music source separation model, under MIT",
+          "summary": "Meta's FAIR team released code and weights for Stem Fission, which splits songs into vocals, drums, bass and other stems. It conditions the separator on a self-supervised music foundation model (PupuM2D). There are three checkpoints: a 1.03B-parameter Large, a 444M Small that is about 40x faster, and a dereverb model. The authors say human listeners rate its output about as highly as the real stems, but the README gives no SDR scores.",
+          "tags": [ "model-release" ],
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/facebookresearch/stem-fission" },
+            { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51094636" }
+          ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "agent-wechat, an open-source WeChat client built for AI agents, gains about 1,900 stars in a day",
+          "summary": "GitHub user thisnick's MIT-licensed Rust project offers a desktop app, a `wx` CLI, an HTTP/WebSocket API and an OpenClaw plugin, so agents can handle DMs, groups, media, Moments and contacts without GUI scraping or memory hooks. It is based on the official WeChat for Linux client. It is not endorsed by Tencent, and the README warns that WeChat may restrict accounts that use it. GitHub trending showed 1,875 stars today and about 4.9k in total.",
+          "sources": [
+            { "name": "GitHub", "url": "https://github.com/thisnick/agent-wechat" }
+          ],
+          "image": { "url": "https://github.com/thisnick/agent-wechat/raw/main/docs/public/demo/desktop.jpg", "alt": "Screenshot of the agent-wechat desktop client" } }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Narrow Neurons Mediate Broad Misalignments: about 100 MLP neurons drive emergent misalignment",
+          "summary": "Fine-tuning a model on narrowly bad data can make it misbehave on unrelated questions. Across nine models (4B–70B) from five families, the authors trace this to fewer than 0.05% of feed-forward neurons. Nudging those 100 neurons causes misalignment with no weight updates, and zeroing them reduces it. Their activity rises before misalignment shows up during training, and anchoring them during fine-tuning curbs it while the narrow task is still learned.",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.41736" }
+          ],
+          "image": { "url": "https://arxiv.org/html/2612.41736v1/fig_readout_axis_llama_l12_l13.png", "alt": "Vocabulary readout of the layer-12/13 update in Llama-3.1-8B-Instruct, showing the top tokens at each pole" } },
+        { "headline": "AfterSWE: coding agents often change interfaces nobody asked them to, even when tests pass",
+          "summary": "Xingdi Yuan and Zhengyan Shi ran 4,640 agent runs on 116 open-ended requests across 29 CLI projects. In 26% of runs, agents made two or more unrequested changes, such as new options or changed default behavior. With narrowly specified requests the rate fell to 0.5%. Among patches that passed tests, about 10% of Claude Haiku 5.5's, 25% of GPT-6.1 Sol's and 50% of Qwen3.8-Flash's still had four or more extra changes.",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.41689" }
+          ] },
+        { "headline": "Goyo makes LLM serving bitwise reproducible across batch sizes at 89% of vLLM's throughput",
+          "summary": "The same prompt can give different outputs depending on batch size, because GPU kernels change the order of floating-point additions. This paper fixes the reduction order in matmul, attention and AllReduce kernels. On H200s with Qwen3, outputs were identical across all tested batch sizes. In fp8 RL post-training, training and rollout inference stopped disagreeing, a common source of instability.",
+          "sources": [
+            { "name": "arXiv", "url": "https://arxiv.org/abs/2612.41668" }
+          ] }
+      ] }
+  ]
+}
