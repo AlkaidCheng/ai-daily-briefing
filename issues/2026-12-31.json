@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "heading": "Thursday, December 31, 2026",
+  "topLine": "The New York Times reports that SpaceX engineers secretly used Anthropic's Claude to help train Grok for more than a year; Musk disputes parts of the account but calls the amount of Claude data 'microscopic'.",
+  "coverage": { "start": "2026-12-30T15:07:00Z", "end": "2026-12-31T15:07:08Z" },
+  "sections": [
+    { "name": "Company announcements",
+      "items": [
+        { "headline": "NYT: SpaceX engineers used Claude to help train Grok for over a year; Musk says 'I cut them off'",
+          "summary": "Citing more than a dozen current and former employees, the Times says SpaceX engineers compared Grok with Claude and fed Claude's answers in as training data, kept going through personal accounts and outside services after Anthropic cut xAI's access in January, and that one project collected 100,000 Claude coding examples before SpaceX shut such work down last month after Anthropic complained. On X, Musk said he ended access himself and called the Claude data 'microscopic' next to Grok's roughly 130 trillion training tokens; Anthropic declined to comment. The story topped Hacker News with 544 points.",
+          "sources": [ { "name": "The Next Web", "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51121955" } ] },
+        { "headline": "A researcher posts cache files suggesting Claude Desktop sent private chat titles to fraud tracker Sift through an Anthropic subdomain",
+          "summary": "David Bellamy published raw macOS Claude Desktop cache files suggesting that Sift Science's script loads from s-cdn.anthropic.com, which is CNAME-aliased to Sift's servers. One page-view beacon carried a plaintext chat title about a health query, plus the account UUID, the chat URL and about 75 device-fingerprint fields. Message text was not included, and Sift is on Anthropic's published subprocessor list for fraud detection. Tom's Hardware reports that Anthropic has not commented and that recent app updates no longer send chat titles. It was the top story on Hacker News today, with 862 points.",
+          "sources": [ { "name": "GitHub evidence repo", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence" },
+                       { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51130170" } ] }
+      ] },
+    { "name": "AI tools & code",
+      "items": [
+        { "headline": "agent-sprite-forge, a set of agent skills that make 2D game art and playable browser games, tops GitHub trending",
+          "summary": "From GitHub user 0x0funky, it turns a prompt into characters, animations, maps and whole browser games, with export to Godot 4, Aseprite, Tiled and LDtk. It works through Claude Code, Codex, Grok or Antigravity, so no API key is needed. It gained about 1,250 stars in a day, to about 15,600.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/0x0funky/agent-sprite-forge" } ],
+          "image": { "url": "https://github.com/0x0funky/agent-sprite-forge/raw/main/src/banner.png", "alt": "agent-sprite-forge banner showing generated pixel-art game characters" } },
+        { "headline": "Shrooms.md, a tongue-in-cheek skill that 'doses' coding agents to break them out of repetitive loops, draws 650 points on HN",
+          "summary": "xraymemory's MIT-licensed Claude skill adds /shrooms commands at 'light', 'common' and 'heroic' doses. Each feeds the agent a prompt mixture meant to push it off a stuck approach and toward more creative output. The repo has about 940 stars, and the HN thread has 182 comments.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/xraymemory/shrooms.md" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51120843" } ] },
+        { "headline": "picgrep brings ripgrep-style search to local image folders, built for terminals and coding agents",
+          "summary": "sunmodza's Rust CLI answers queries like \"cat{2} on sofa -dog\" by chaining local ONNX models: YOLO and RT-DETR detectors, OCR, CLIP/SigLIP 2, Depth Anything and DINOv2. It runs the cheapest checks first, stays fully offline and sends no telemetry. As a Show HN it drew 115 points.",
+          "sources": [ { "name": "GitHub", "url": "https://github.com/sunmodza/picgrep" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51129845" } ] }
+      ] },
+    { "name": "Research papers",
+      "items": [
+        { "headline": "Most reported gains in RL post-training of LLMs are hard to tell apart from seed noise",
+          "summary": "Researchers from Duke, Georgia Tech, UMass Amherst and UIUC reviewed 292 papers. Only 10.6% repeated training for their main comparison, and the median reported gain was just 1.9 points. Against 823 published estimates of run-to-run variance, only 37.6% of the matched gains clear a standard significance bar at the median noise level. The takeaway is that many RL fine-tuning 'improvements' in the literature may not be real.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.47345" } ] },
+        { "headline": "Omni Agents' Last Exam: 88 professional audio-visual production tasks, and the best agent averages 62/100",
+          "summary": "Researchers from Nanjing University and Alibaba built OmniALE: long, real-world media jobs across eight domains, such as Foley work and syncing footage to audio. Agents work in a GPU sandbox with professional software, and verifiers re-render each project to grade it. Out of 17 model-and-harness setups, Claude Opus 5.6 ranked first at 62.34. Most zero scores came from missing or broken deliverables, and perception errors were the leading cause of failure.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.48994" } ],
+          "image": { "url": "https://arxiv.org/html/2612.48994v1/OmniALE_teaser.png", "alt": "Example OmniALE tasks across eight professional audio-visual domains" } },
+        { "headline": "WoRV-0: a 9B robot-control model trained only on simulated demos matches a frontier model on a memory-and-reasoning benchmark",
+          "summary": "Open robot-control VLMs score just 2.6–18.5% zero-shot on RoboMME, against 92.1% for a frontier model. WoRV-0 is trained on 26K simulated demonstrations that record what the expert saw, remembered and decided, using about 401 H200 GPU-hours. It reaches 93.1% on RoboMME and 71.5% on LIBERO-PRO. The authors say weights, code and data are released. It was the top Hugging Face daily paper today, with 103 upvotes.",
+          "tags": [ "model-release" ],
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.47164" },
+                       { "name": "HF papers", "url": "https://huggingface.co/papers/2612.47164" } ] },
+        { "headline": "'Machine Studying': Omar Khattab's group asks whether agents can study a new domain from raw documents before an open-book test",
+          "summary": "The paper defines an agent's expertise as how efficiently extra inference compute turns into accuracy, and builds StudyBench on seven code repositories to measure it. Of four study strategies (reading, memorizing, practice and scaffolding), practice helps most. But its gains mostly transfer across corpora, which suggests agents are learning general test-taking skills rather than domain knowledge, and every method falls far short of the ceiling.",
+          "sources": [ { "name": "arXiv", "url": "https://arxiv.org/abs/2612.47254" } ] }
+      ] },
+    { "name": "Policy & industry",
+      "items": [
+        { "headline": "California's AI watermark rule reaches model-hosting sites on January 1",
+          "summary": "From tomorrow, the California AI Transparency Act (SB 942, as amended by AB 853) bars websites from knowingly letting California residents download generative models that lack the required hidden provenance marks. Large platforms also take on new duties. Text-only models appear to be out of scope. Commentators say key terms such as 'knowingly' and 'technically feasible' are undefined, which raises questions for hubs like Hugging Face. The change drew 161 points on HN.",
+          "sources": [ { "name": "c2paviewer explainer", "url": "https://c2paviewer.com/articles/california-ai-transparency-act-c2pa" },
+                       { "name": "HN thread", "url": "https://news.ycombinator.com/item?id=51129875" } ] }
+      ] }
+  ]
+}
